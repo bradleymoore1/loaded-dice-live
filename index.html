@@ -1,0 +1,2565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Tommy Simpson & The Loaded Dice — Live Music out of East Texas</title>
+<meta name="description" content="Tommy Simpson and the Loaded Dice — rock, country, and soul straight out of East Texas. Tour dates, music, videos, and photos." />
+<meta name="theme-color" content="#0b1023" />
+
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon.png" />
+<link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+<meta name="apple-mobile-web-app-title" content="Loaded Dice" />
+<meta name="application-name" content="Tommy Simpson & The Loaded Dice" />
+
+<!-- Open Graph (Facebook, iMessage, LinkedIn, Slack, Discord) -->
+<meta property="og:type" content="music.musician" />
+<meta property="og:site_name" content="Tommy Simpson & The Loaded Dice" />
+<meta property="og:title" content="Tommy Simpson & The Loaded Dice" />
+<meta property="og:description" content="Rock · Country · Soul out of East Texas. Tour dates, music, videos & photos — Loaded From The Start." />
+<meta property="og:url" content="https://bradleymoore1.github.io/loaded-dice-live/" />
+<meta property="og:image" content="https://bradleymoore1.github.io/loaded-dice-live/images/newbandpic.jpg" />
+<meta property="og:image:secure_url" content="https://bradleymoore1.github.io/loaded-dice-live/images/newbandpic.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="2048" />
+<meta property="og:image:height" content="1843" />
+<meta property="og:image:alt" content="Tommy Simpson & The Loaded Dice — live out of East Texas" />
+<meta property="og:locale" content="en_US" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Tommy Simpson & The Loaded Dice" />
+<meta name="twitter:description" content="Rock · Country · Soul out of East Texas. Tour dates, music, videos & photos." />
+<meta name="twitter:image" content="https://bradleymoore1.github.io/loaded-dice-live/images/newbandpic.jpg" />
+<meta name="twitter:image:alt" content="Tommy Simpson & The Loaded Dice" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Special+Elite&family=Cinzel:wght@700;900&family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#100b19;
+    --ink:#100c1a;
+    --panel:#1b1428;
+    --panel-2:#261b37;
+    --line:#4c3c63;
+    --violet:#c0a3fa;
+    --mint-rgb:115 236 203;
+    --rose-rgb:255 131 183;
+    --mint:rgb(var(--mint-rgb));
+    --rose:rgb(var(--rose-rgb));
+    --bone:#fbf2e8;
+    --bone-dim:#d2c6dd;
+    --spectrum:linear-gradient(100deg,#ff97bd,#ffc37c 25%,#f5e78f 43%,#82eed4 65%,#9bafff 82%,#e9a0fd);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html{scroll-behavior:smooth;overflow-x:hidden;max-width:100vw}
+  body{
+    background:var(--bg);
+    color:var(--bone);
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    line-height:1.55;
+    overflow-x:hidden;
+    max-width:100vw;
+    -webkit-font-smoothing:antialiased;
+    -webkit-text-size-adjust:100%;
+  }
+  img,iframe,video{max-width:100%;display:block}
+  iframe{width:100%}
+  a{color:var(--violet);text-decoration:none}
+  a:hover{color:var(--mint)}
+
+  /* === BACKGROUND TEXTURE === */
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    background:
+      radial-gradient(1200px 800px at 85% 2%, #311849, transparent 65%),
+      radial-gradient(900px 660px at 0% 44%, #142c32, transparent 68%),
+      radial-gradient(850px 700px at 90% 100%, #34152c, transparent 65%);
+    pointer-events:none;
+    z-index:-2;
+  }
+  body::after{
+    content:"";
+    position:fixed;inset:0;
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    pointer-events:none;
+    z-index:-1;
+    opacity:.6;
+  }
+
+  /* === NAV === */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 28px;
+    background:linear-gradient(to bottom, rgba(16,11,25,.92), rgba(16,11,25,.4) 75%, transparent);
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+    transition:top .2s ease, padding .25s ease, background .25s ease;
+  }
+  nav .brand{
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:16px;letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--bone);
+    text-shadow:0 0 12px rgb(var(--mint-rgb) / .4);
+  }
+  nav ul{list-style:none;display:flex;gap:24px}
+  nav ul a{
+    color:var(--bone-dim);
+    font-family:'Bebas Neue',sans-serif;
+    font-size:18px;letter-spacing:.12em;
+    transition:color .2s;
+  }
+  nav ul a:hover{color:var(--mint)}
+  .menu-toggle{display:none;background:none;border:0;color:var(--bone);font-size:24px;cursor:pointer}
+  @media(max-width:940px){
+    nav ul{display:none}
+    nav.open ul{
+      display:flex;flex-direction:column;
+      position:absolute;top:100%;left:0;right:0;
+      background:rgba(16,11,25,.97);padding:20px 28px;gap:16px;
+      border-bottom:1px solid var(--line);
+    }
+    .menu-toggle{display:block}
+  }
+
+  /* === HERO === */
+  .hero{
+    min-height:100vh;min-height:100svh;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    text-align:center;
+    padding:95px 20px 60px;
+    position:relative;isolation:isolate;overflow:hidden;
+  }
+  @media(max-width:600px){.hero{padding:85px 16px 50px}}
+  .hero-bg{
+    position:absolute;inset:0;
+    background:
+      url('images/674389156_1690586196075095_7882801402599563713_n.jpg') center/cover no-repeat,
+      radial-gradient(ellipse at 50% 30%, #372350 0%, #20172e 40%, var(--bg) 80%);
+    filter:grayscale(.15) contrast(1.1) brightness(.5);
+    z-index:-1;
+  }
+  .hero-bg::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse at 10% 78%, #fa58a46e, transparent 50%),
+      radial-gradient(ellipse at 87% 23%, #397edf82, transparent 54%),
+      radial-gradient(ellipse at 86% 82%, #6de0a955, transparent 44%);
+    mix-blend-mode:screen;
+  }
+  .hero-lights{
+    position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:
+      repeating-radial-gradient(ellipse at 8% 84%, transparent 0 36px, #ea7ac91e 38px 39px, transparent 42px 57px),
+      repeating-radial-gradient(ellipse at 90% 20%, transparent 0 31px, #7fdfec20 34px 35px, transparent 37px 51px);
+    mask-image:linear-gradient(100deg,#000,transparent 38%,transparent 62%,#000);
+  }
+  .hero-bg::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg,#10091952,transparent 50%,#100b19d9),
+      radial-gradient(ellipse at center,#100719a6 12%,transparent 72%);
+  }
+  .hero h1{
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(34px,6.5vw,96px);
+    line-height:.95;letter-spacing:.04em;
+    text-transform:uppercase;
+    background:linear-gradient(180deg,#fff4dc 6%,#ffc0ca 48%,#c19aff 78%,#81efdc 100%);
+    -webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 4px 40px #eb88ff55;
+    margin:0 auto 6px;
+    max-width:14ch;
+    width:100%;
+    filter:drop-shadow(0 4px 0 #1a092a);
+  }
+  .hero h1 .top{display:block;font-size:1em}
+  .hero h1 .bot{
+    display:block;
+    font-size:.78em;
+    margin-top:-.04em;
+  }
+  .hero h1 .amp{
+    font-family:'Special Elite',serif;font-weight:400;
+    font-size:.7em;color:var(--violet);
+    -webkit-text-fill-color:var(--violet);
+    margin:0 .15em;
+    display:inline-block;
+    vertical-align:.05em;
+  }
+  .hero .tagline{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:clamp(18px,2.6vw,28px);
+    letter-spacing:.4em;
+    color:var(--bone);
+    margin-top:14px;
+    text-shadow:0 0 18px rgba(0,0,0,.8);
+  }
+  .hero .subtag{
+    font-family:'Special Elite',serif;
+    color:var(--bone-dim);
+    margin-top:18px;
+    font-size:15px;
+    max-width:560px;
+  }
+  .hero-cta{
+    margin-top:36px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;
+  }
+  @media(max-width:480px){
+    .hero-cta{flex-direction:column;width:100%;max-width:320px}
+    .hero-cta .btn{width:100%;justify-content:center}
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:13px 24px;
+    font-family:'Bebas Neue',sans-serif;
+    font-size:18px;letter-spacing:.14em;
+    border:1px solid var(--mint);
+    color:var(--bone);
+    background:linear-gradient(180deg, rgb(var(--mint-rgb) / .18), rgb(var(--rose-rgb) / .18));
+    cursor:pointer;
+    transition:all .2s ease;
+    border-radius:2px;
+  }
+  .btn:hover{
+    background:var(--mint);
+    color:var(--ink);
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgb(var(--mint-rgb) / .35);
+  }
+  .btn.ghost{background:transparent;border-color:var(--bone-dim);color:var(--bone-dim)}
+  .btn.ghost:hover{border-color:var(--mint);color:var(--ink);background:var(--mint)}
+
+  /* === SECTION SHELL === */
+  section{padding:100px 32px;position:relative}
+  @media(max-width:720px){section{padding:70px 18px}}
+  @media(max-width:400px){section{padding:60px 14px}}
+  .wrap{max-width:1080px;margin:0 auto;width:100%}
+  .eyebrow{
+    font-family:'Bebas Neue',sans-serif;
+    color:var(--mint);
+    font-size:14px;letter-spacing:.45em;
+    text-transform:uppercase;
+    margin-bottom:14px;
+    display:inline-block;
+    padding:5px 12px;
+    border:1px solid var(--mint);
+    border-radius:2px;
+    background:rgb(var(--mint-rgb) / .06);
+  }
+  h2{
+    font-family:'Anton',sans-serif;font-weight:400;
+    font-size:clamp(36px,5vw,64px);
+    letter-spacing:.03em;
+    text-transform:uppercase;
+    color:var(--bone);
+    margin-bottom:44px;
+    line-height:1;
+  }
+  h2::after{
+    content:"";
+    display:block;
+    width:64px;height:3px;
+    background:linear-gradient(90deg, var(--violet), transparent);
+    margin-top:14px;
+  }
+
+  /* === SCHEDULE === */
+  .shows-booking{margin-bottom:24px;background:var(--mint);color:var(--ink)}
+  .shows-booking:hover,.form-actions button:hover{background:#b6f7e5}
+  #shows .show{
+    display:grid;
+    grid-template-columns:120px 1fr auto;
+    gap:24px;
+    align-items:center;
+    padding:22px 26px;
+    background:linear-gradient(180deg, var(--panel), var(--panel-2));
+    border:1px solid var(--line);
+    border-left:3px solid var(--mint);
+    margin-bottom:14px;
+    transition:transform .2s, border-color .2s, box-shadow .2s;
+    position:relative;
+  }
+  #shows .show:hover{
+    transform:translateX(4px);
+    border-left-color:var(--rose);
+    box-shadow:0 8px 28px rgba(0,0,0,.5);
+  }
+  #shows .show.tonight{
+    border-left-color:var(--rose);
+    border-left-width:5px;
+    background:
+      linear-gradient(90deg, rgb(var(--rose-rgb) / .15), transparent 40%),
+      linear-gradient(180deg, var(--panel), var(--panel-2));
+    box-shadow:0 0 30px rgb(var(--rose-rgb) / .25);
+  }
+  #shows .show.tonight::before{
+    content:"";
+    position:absolute;left:-5px;top:0;bottom:0;width:5px;
+    background:var(--rose);
+    box-shadow:0 0 12px var(--mint), 0 0 24px rgb(var(--rose-rgb) / .5);
+    animation:pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse{
+    0%,100%{opacity:1}
+    50%{opacity:.55}
+  }
+  .show-badge{
+    display:inline-block;
+    font-family:'Bebas Neue',sans-serif;
+    font-size:11px;letter-spacing:.22em;
+    padding:3px 8px;
+    border-radius:2px;
+    margin-bottom:6px;
+    text-transform:uppercase;
+  }
+  .show-badge.tonight{background:var(--rose);color:var(--ink);animation:pulse 2s ease-in-out infinite}
+  .show-badge.soon{background:rgb(var(--mint-rgb) / .15);color:var(--mint);border:1px solid var(--mint)}
+  .show-badge.past{background:rgba(0,0,0,.3);color:var(--bone-dim);border:1px solid var(--line)}
+  .show .date{
+    font-family:'Bebas Neue',sans-serif;
+    text-align:center;
+    line-height:1;
+  }
+  .show .date .mo{
+    color:var(--mint);
+    font-size:18px;letter-spacing:.15em;
+  }
+  .show .date .day{
+    font-size:42px;color:var(--bone);
+    margin:2px 0;
+  }
+  .show .date .yr{
+    font-size:12px;color:var(--bone-dim);letter-spacing:.2em;
+  }
+  .show .info .venue{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:24px;letter-spacing:.04em;color:var(--bone);
+  }
+  .show .info .city{
+    font-family:'Special Elite',serif;
+    color:var(--bone-dim);font-size:14px;margin-top:2px;
+  }
+  .show .time{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:22px;color:var(--violet);
+    letter-spacing:.06em;
+  }
+  @media(max-width:600px){
+    #shows .show{grid-template-columns:80px 1fr;grid-template-areas:"date info" "date time";gap:14px;padding:18px}
+    .show .date{grid-area:date}
+    .show .info{grid-area:info}
+    .show .time{grid-area:time;text-align:left;font-size:18px}
+    .show .date .day{font-size:32px}
+    .show .info .venue{font-size:20px}
+  }
+
+  /* === MUSIC / VIDEO === */
+  .media-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+    align-items:stretch;
+  }
+  @media(max-width:900px){.media-grid{grid-template-columns:1fr}}
+  .media-card{
+    background:linear-gradient(180deg, var(--panel), var(--panel-2));
+    border:1px solid var(--line);
+    padding:24px;
+    border-radius:2px;
+    display:flex;flex-direction:column;
+  }
+  .media-card > .yt-wrap,
+  .media-card > .tab-panel{margin-bottom:auto}
+  .media-card h3{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:24px;letter-spacing:.2em;
+    color:var(--mint);
+    margin-bottom:16px;
+  }
+  .media-card iframe{
+    width:100%;border:0;border-radius:2px;
+    background:#000;
+  }
+  .yt-wrap{
+    aspect-ratio:16/9;
+    min-height:380px;
+    margin-bottom:16px;
+    width:100%;
+  }
+  .yt-wrap iframe{height:100%;width:100%}
+  .listen-links{margin-top:auto}
+  @media(max-width:720px){
+    .yt-wrap{min-height:0}
+    .media-card{padding:18px}
+    .media-card iframe[src*="spotify"],
+    .media-card iframe[src*="apple"]{height:352px}
+  }
+  .listen-links{
+    display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;
+  }
+  .listen-links a{
+    flex:1 1 140px;text-align:center;
+    padding:10px 14px;border:1px solid var(--line);
+    font-family:'Bebas Neue',sans-serif;letter-spacing:.15em;
+    color:var(--bone-dim);transition:all .2s;
+    font-size:14px;
+    white-space:nowrap;
+  }
+  .listen-links a:hover{border-color:var(--mint);color:var(--bone);background:rgb(var(--mint-rgb) / .1)}
+  @media(max-width:600px){
+    .listen-links{flex-direction:column;gap:8px}
+    .listen-links a{flex:1 1 auto;width:100%}
+  }
+
+  /* === STREAMING TABS === */
+  .streaming-tabs{
+    display:flex;gap:2px;margin-bottom:14px;
+    border-bottom:1px solid var(--line);
+  }
+  .streaming-tabs .tab{
+    flex:1;
+    background:transparent;border:0;
+    color:var(--bone-dim);
+    font-family:'Bebas Neue',sans-serif;
+    font-size:16px;letter-spacing:.18em;
+    padding:10px 0;cursor:pointer;
+    border-bottom:2px solid transparent;
+    transition:all .2s;
+  }
+  .streaming-tabs .tab:hover{color:var(--bone)}
+  .streaming-tabs .tab.active{
+    color:var(--mint);
+    border-bottom-color:var(--mint);
+  }
+  .tab-panel{display:none}
+  .tab-panel.active{display:block}
+
+  /* === BOOKING FORM === */
+  #booking{
+    background:
+      linear-gradient(180deg, rgb(var(--mint-rgb) / .06), transparent 40%),
+      radial-gradient(ellipse at 50% 0%, rgb(var(--rose-rgb) / .12), transparent 50%);
+  }
+  .booking-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    max-width:760px;
+  }
+  .booking-grid .full{grid-column:1/-1}
+  @media(max-width:600px){.booking-grid{grid-template-columns:1fr}}
+  .field label{
+    display:block;
+    font-family:'Bebas Neue',sans-serif;
+    font-size:13px;letter-spacing:.2em;
+    color:var(--mint);
+    margin-bottom:6px;
+  }
+  .field input, .field select, .field textarea{
+    width:100%;
+    background:var(--panel);
+    border:1px solid var(--line);
+    color:var(--bone);
+    padding:12px 14px;
+    font-family:'Inter',sans-serif;
+    font-size:15px;
+    border-radius:2px;
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none;
+    border-color:var(--mint);
+    box-shadow:0 0 0 3px rgb(var(--mint-rgb) / .15);
+  }
+  .field textarea{min-height:120px;resize:vertical}
+  .field select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%2373eccb' d='M6 8 0 0h12z'/></svg>");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+  .form-actions{margin-top:20px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .form-actions button{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:20px;letter-spacing:.2em;
+    padding:14px 32px;
+    background:var(--mint);
+    color:var(--ink);border:0;cursor:pointer;
+    border-radius:2px;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .form-actions button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 28px rgb(var(--mint-rgb) / .4);
+  }
+  .form-note{
+    font-family:'Special Elite',serif;
+    color:var(--bone-dim);font-size:13px;
+  }
+  .form-success{
+    display:none;
+    padding:20px;border:1px solid var(--mint);
+    background:rgb(var(--mint-rgb) / .08);
+    color:var(--bone);
+    font-family:'Special Elite',serif;
+    margin-bottom:20px;
+  }
+  .form-success.show{display:block}
+
+  /* === INTERVIEWS === */
+  #press{padding-block:48px;scroll-margin-top:60px}
+  #press h2{font-size:clamp(24px,4vw,36px);margin-bottom:20px}
+  .interview{max-width:740px;border:1px solid var(--line);background:#190e22}
+  .interview summary{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    padding:18px 20px;cursor:pointer;list-style:none;
+    color:var(--bone);font-family:'Bebas Neue',sans-serif;
+    font-size:clamp(19px,3vw,25px);letter-spacing:.045em;
+  }
+  .interview summary::-webkit-details-marker{display:none}
+  .interview summary::after{
+    content:"";width:9px;height:9px;border:solid var(--mint);border-width:0 2px 2px 0;
+    transform:rotate(45deg);margin:0 3px 4px 0;flex:none;
+  }
+  .interview[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+  .interview summary:hover{background:#251533}
+  .interview-body{padding:0 20px 20px;color:var(--bone-dim)}
+  .interview-body p{margin-bottom:12px}
+  .interview-credit{display:block;margin-top:14px;font-size:13px;color:var(--bone-dim)}
+  .interview-credit a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+  .interview-video{width:100%;aspect-ratio:16/9;border:0;background:#000}
+  .interview-watch{display:inline-block;margin-top:12px}
+
+  /* === GALLERY === */
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(220px, 1fr));
+    gap:10px;
+  }
+  @media(max-width:720px){
+    .gallery{grid-template-columns:repeat(2, 1fr);gap:6px}
+  }
+  .gallery .tile{
+    aspect-ratio:1;
+    overflow:hidden;
+    cursor:pointer;
+    position:relative;
+    background:var(--panel);
+    border:1px solid var(--line);
+  }
+  .gallery .tile:focus-visible{outline-offset:-4px}
+  .gallery .tile:nth-child(3n + 1){border-color:#d985c77a}
+  .gallery .tile:nth-child(3n + 2){border-color:#84e4cc70}
+  .gallery .tile:nth-child(3n){border-color:#a482f77a}
+  .gallery .tile img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .5s ease, filter .3s;
+    filter:saturate(.9) contrast(1.05);
+  }
+  .gallery .tile:hover img{transform:scale(1.08);filter:saturate(1.1) contrast(1.1)}
+  .gallery .tile::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, transparent 60%, rgba(16,11,25,.7));
+    pointer-events:none;opacity:.6;transition:opacity .3s;
+  }
+  .gallery .tile:hover::after{opacity:.2}
+
+  .lightbox{
+    position:fixed;inset:0;z-index:100;
+    background:rgba(0,0,0,.93);
+    display:none;align-items:center;justify-content:center;
+    padding:20px;
+  }
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:95%;max-height:90vh;object-fit:contain}
+  .lightbox .close{
+    position:absolute;top:20px;right:24px;
+    background:none;border:0;color:var(--bone);font-size:36px;cursor:pointer;
+  }
+
+  /* === FOOTER === */
+  footer{
+    text-align:center;padding:60px 24px 40px;
+    border-top:1px solid var(--line);
+    background:linear-gradient(180deg, transparent, rgba(0,0,0,.4));
+    margin-top:40px;
+  }
+  footer .social{display:flex;gap:18px;justify-content:center;margin-bottom:18px}
+  footer .social a{
+    width:46px;height:46px;border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    transition:all .2s;color:var(--bone-dim);
+  }
+  footer .social a:hover{border-color:var(--mint);color:var(--mint);transform:translateY(-3px)}
+  footer .social svg{width:22px;height:22px;fill:currentColor}
+  footer .copy{
+    font-family:'Special Elite',serif;
+    color:var(--bone-dim);font-size:13px;
+  }
+  footer .copy .brand{color:var(--violet);font-family:'Cinzel',serif;font-weight:900;letter-spacing:.15em;text-transform:uppercase;display:block;margin-bottom:4px;font-size:16px}
+
+  /* === DIVIDER === */
+  .divider{
+    height:2px;
+    background:var(--spectrum);
+    mask-image:linear-gradient(90deg,transparent,#000 24% 76%,transparent);
+    opacity:.65;margin:0 auto;max-width:800px;
+  }
+
+  /* === ABOUT === */
+  #about p{
+    font-family:'Special Elite',serif;
+    font-size:18px;line-height:1.8;
+    color:var(--bone-dim);max-width:760px;
+  }
+  #about p + p{margin-top:18px}
+  #about .pull{
+    color:var(--bone);font-size:22px;
+    border-left:3px solid var(--mint);
+    padding-left:20px;margin:30px 0;
+  }
+
+  /* ============================================================
+     ROCK-N-ROLL MOTION
+     Neon-sign flicker on the name, embers drifting off the stage,
+     restrained glow on the buttons. No constant blinking.
+     ============================================================ */
+
+  /* --- Embers rising off the stage --- */
+  .embers{
+    position:absolute;inset:0;
+    overflow:hidden;pointer-events:none;
+    z-index:0;
+  }
+  .ember{
+    position:absolute;bottom:-12px;
+    width:5px;height:5px;border-radius:50%;
+    background:radial-gradient(circle, #eefdf8 0%, var(--violet) 45%, var(--mint) 70%, transparent 72%);
+    box-shadow:0 0 7px 1px rgb(var(--mint-rgb) / .85);
+    opacity:0;
+    animation:rise linear infinite;
+  }
+  @keyframes rise{
+    0%   { transform:translateY(0) translateX(0) scale(1);   opacity:0; }
+    8%   { opacity:.9; }
+    50%  { transform:translateY(-46vh) translateX(var(--dx,18px)) scale(.85); opacity:.75; }
+    100% { transform:translateY(-94vh) translateX(calc(var(--dx,18px) * -1.4)) scale(.25); opacity:0; }
+  }
+  /* keep hero copy above the embers */
+  .hero h1, .hero .tagline, .hero .subtag, .hero-cta{position:relative;z-index:2}
+
+  /* --- Buttons: steady low glow + shine only on hover --- */
+  @keyframes breathe{
+    0%,100%{ box-shadow:0 0 10px rgb(var(--mint-rgb) / .22), inset 0 0 12px rgb(var(--mint-rgb) / .06); }
+    50%    { box-shadow:0 0 20px rgb(var(--mint-rgb) / .45), inset 0 0 16px rgb(var(--mint-rgb) / .12); }
+  }
+  @keyframes shineSweep{
+    0%  { transform:translateX(-160%) skewX(-20deg); }
+    100%{ transform:translateX(260%)  skewX(-20deg); }
+  }
+  .hero-cta .btn{position:relative;overflow:hidden}
+  .hero-cta .btn:not(.ghost){animation:breathe 4s ease-in-out infinite}
+  .hero-cta .btn::after{
+    content:"";
+    position:absolute;top:0;left:0;
+    width:38%;height:100%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.5), transparent);
+    transform:translateX(-160%) skewX(-20deg);
+    pointer-events:none;
+  }
+  .hero-cta .btn:hover::after{animation:shineSweep .7s ease-out}
+
+  nav .nav-book{color:var(--mint);font-weight:700}
+
+  /* ============================================================
+     "BIG BAND" POLISH — cinematic hero, tour marquee, reveals
+     ============================================================ */
+
+  /* --- Nav gets a solid backing + hairline once you scroll --- */
+  nav.scrolled{
+    background:linear-gradient(to bottom, rgba(16,11,25,.96), rgba(16,11,25,.85));
+    border-bottom:1px solid var(--line);
+    box-shadow:0 6px 24px rgba(0,0,0,.45);
+    padding-top:10px;padding-bottom:10px;
+  }
+  nav{transition:padding .25s ease, background .25s ease}
+
+  /* --- Slow cinematic drift on the hero photo (Ken Burns) --- */
+  @keyframes kenburns{
+    0%  { transform:scale(1.06) translate3d(0,0,0); }
+    100%{ transform:scale(1.16) translate3d(-1.5%,-2%,0); }
+  }
+  .hero-bg{
+    animation:kenburns 24s ease-in-out infinite alternate;
+    will-change:transform;
+  }
+  /* kicker above the name — reads like a tour headline */
+  .hero-kicker{
+    position:relative;z-index:2;
+    font-family:'Bebas Neue',sans-serif;
+    letter-spacing:.5em;
+    font-size:clamp(11px,1.6vw,15px);
+    text-transform:uppercase;
+    color:var(--violet);
+    margin-bottom:20px;
+    display:inline-flex;align-items:center;gap:14px;
+    text-shadow:0 0 16px rgba(0,0,0,.9);
+  }
+  .hero-kicker::before,.hero-kicker::after{
+    content:"";width:38px;height:1px;
+    background:linear-gradient(90deg,transparent,var(--mint));
+  }
+  .hero-kicker::after{transform:scaleX(-1)}
+
+  /* --- Scrolling TOUR marquee under the hero --- */
+  .ticker{
+    position:relative;z-index:1;
+    background:var(--spectrum);
+    border-top:2px solid rgba(0,0,0,.35);
+    border-bottom:2px solid rgba(0,0,0,.35);
+    overflow:hidden;white-space:nowrap;
+    padding:12px 0;
+    box-shadow:0 8px 34px #c16dff38;
+  }
+  .ticker__track{
+    display:inline-flex;align-items:center;
+    animation:tickerScroll 32s linear infinite;
+  }
+  .ticker:hover .ticker__track{animation-play-state:paused}
+  .ticker__track > span{
+    font-family:'Anton',sans-serif;text-transform:uppercase;
+    font-size:clamp(16px,2.4vw,24px);
+    letter-spacing:.06em;color:#201331;
+    padding:0 22px;
+    text-shadow:0 1px 0 rgba(255,255,255,.15);
+  }
+  .ticker__track .dot{color:#100b19;opacity:.6;font-size:.7em;vertical-align:.15em}
+  @keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* --- Scroll-reveal: elements fade + rise into view --- */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}
+  .reveal.d2{transition-delay:.16s}
+  .reveal.d3{transition-delay:.24s}
+
+  /* ============================================================
+     EXTRA GRIT — moving film grain, screen-print headers,
+     ticket-stub show rows, rotating stage light
+     ============================================================ */
+
+  /* --- Living film grain over everything --- */
+  body::after{ inset:-140px; animation:grain .42s steps(1,end) infinite; }
+  @keyframes grain{
+    0%  {transform:translate(0,0)}
+    10% {transform:translate(-3%,-2%)}
+    20% {transform:translate(-5%,3%)}
+    30% {transform:translate(4%,-4%)}
+    40% {transform:translate(-2%,5%)}
+    50% {transform:translate(3%,2%)}
+    60% {transform:translate(-4%,-1%)}
+    70% {transform:translate(5%,3%)}
+    80% {transform:translate(-2%,-4%)}
+    90% {transform:translate(2%,4%)}
+    100%{transform:translate(0,0)}
+  }
+
+  /* --- Screen-print poster headings --- */
+  h2{
+    text-shadow:
+      2px 2px 0 rgba(0,0,0,.55),
+      5px 5px 0 #a750de50;
+  }
+  .eyebrow{
+    color:var(--mint);background:#18302d;
+    border-color:#73eccb6e;
+    box-shadow:0 0 18px #73eccb25;
+  }
+
+  /* --- Show rows styled like tour tickets --- */
+  #shows .show{
+    border-left-width:4px;
+    transition:transform .22s ease, border-color .22s, box-shadow .22s;
+  }
+  #shows .show .date{
+    border-right:2px dashed rgb(var(--mint-rgb) / .35);
+    padding-right:18px;
+  }
+  #shows .show:hover{
+    transform:translateX(6px) scale(1.008);
+    border-color:var(--mint);
+    box-shadow:0 12px 34px rgba(0,0,0,.6), -8px 0 26px rgb(var(--mint-rgb) / .28);
+  }
+  @media(max-width:600px){
+    #shows .show .date{border-right:0;border-bottom:2px dashed rgb(var(--mint-rgb) / .3);padding-right:0;padding-bottom:8px}
+  }
+
+  /* --- Rotating stage light behind the booking section --- */
+  #booking{position:relative;overflow:hidden}
+  #booking::after{
+    content:"";
+    position:absolute;top:-60%;left:50%;
+    width:150%;height:220%;
+    transform:translateX(-50%);
+    background:conic-gradient(from 0deg,
+      transparent 0 8%,
+      #ad75fb30 12%,
+      transparent 18% 55%,
+      #63e6c52b 60%,
+      transparent 66% 100%);
+    animation:spotlight 16s linear infinite;
+    pointer-events:none;z-index:0;
+  }
+  #booking .wrap{position:relative;z-index:1}
+  @keyframes spotlight{to{transform:translateX(-50%) rotate(360deg)}}
+
+  /* --- 3D dice + ember canvas layers (hero) --- */
+  #dice3d{position:absolute;inset:0;z-index:1;pointer-events:auto;cursor:pointer}
+  #dice3d canvas,.embers canvas{width:100%;height:100%;display:block}
+  #dice3d canvas,.craps-dice-area canvas{animation:diceSpectrum 19s linear infinite}
+  @keyframes diceSpectrum{from{filter:hue-rotate(0deg)}to{filter:hue-rotate(360deg)}}
+  :where(a, button, summary):focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+
+  /* Respect users who ask for less motion */
+  @media(prefers-reduced-motion:reduce){
+    body::after,
+    #booking::after,
+    #dice3d canvas,
+    .craps-dice-area canvas,
+    .hero-bg,
+    .ember,
+    .ticker__track,
+    .hero-cta .btn:not(.ghost),
+    .hero-cta .btn::after,
+    #shows .show.tonight::before,
+    .show-badge.tonight{animation:none !important}
+    .embers,#dice3d{display:none}
+    .reveal{opacity:1;transform:none;transition:none}
+  }
+
+  /* ============================================================
+     CRAPS EASTER EGG — AUTHENTIC CASINO TABLE (10/10 DESIGN)
+     ============================================================ */
+  #craps-overlay{
+    position:fixed;inset:0;z-index:200;
+    background:linear-gradient(180deg, #050a07 0%, #030604 40%, #000000 100%);
+    display:none;flex-direction:column;
+    overflow:hidden;
+    font-family:'Inter',system-ui,sans-serif;
+  }
+  #craps-overlay.open{display:flex}
+  #craps-overlay *{box-sizing:border-box}
+
+  @keyframes crapsFlash{
+    0%{opacity:0;filter:brightness(3) blur(10px)}
+    30%{opacity:1;filter:brightness(1.5) blur(0)}
+    100%{filter:brightness(1)}
+  }
+  #craps-overlay.open{animation:crapsFlash .8s cubic-bezier(0.16, 1, 0.3, 1)}
+
+  .craps-close{
+    position:fixed;top:16px;right:20px;z-index:210;
+    background:rgba(0,0,0,.6);border:1px solid var(--bone-dim);
+    color:var(--bone-dim);font-size:12px;
+    font-family:'Bebas Neue',sans-serif;letter-spacing:.2em;
+    padding:8px 16px;cursor:pointer;border-radius:4px;
+    transition:all .2s;backdrop-filter:blur(4px);
+  }
+  .craps-close:hover{border-color:var(--mint);color:var(--mint);background:rgb(var(--mint-rgb) / .15)}
+
+  /* --- Top HUD Bar --- */
+  .craps-hud{
+    display:flex;align-items:center;justify-content:center;
+    gap:clamp(12px,4vw,40px);padding:12px 20px;flex-shrink:0;
+    background:linear-gradient(180deg, rgba(0,0,0,.7), rgba(0,0,0,0));
+    border-bottom:1px solid rgba(255,255,255,.05);
+  }
+  .craps-hud .hud-item{text-align:center}
+  .craps-hud .hud-label{
+    font-family:'Bebas Neue',sans-serif;font-size:11px;
+    letter-spacing:.3em;color:var(--mint);display:block;
+    opacity:0.9;
+  }
+  .craps-hud .hud-val{
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(18px,3vw,32px);color:var(--bone);
+    text-shadow:0 0 16px rgb(var(--mint-rgb) / .4);
+  }
+  .craps-hud .hud-val.win{color:#4cff8d;text-shadow:0 0 16px rgba(76,255,141,.6)}
+
+  /* === THE TABLE — horizontal overhead craps felt === */
+  .craps-table-wrap{
+    flex:1;display:flex;align-items:center;justify-content:center;
+    padding:10px 20px 80px 20px; /* Leave room for bottom bar */
+    min-height:0;overflow:hidden;
+    perspective:1200px; /* 3D Depth */
+  }
+  .craps-table{
+    width:100%;max-width:1100px;
+    aspect-ratio:2.2/1;max-height:calc(100vh - 180px);
+    background:
+      radial-gradient(ellipse at 50% 50%, #0d5a32, #07381f 70%, #041f11 100%);
+    border:12px solid #3d2314; /* Mahogany Wood Rail */
+    border-radius:40px; /* Rectangular tub, not an oval */
+    box-shadow:
+      0 0 8px rgba(0,0,0,.8),
+      inset 0 0 12px rgba(255,255,255,.1), /* Inner wood highlight */
+      inset 0 16px 40px rgba(0,0,0,.9), /* Deep tub shadow */
+      inset 0 -10px 30px rgba(0,0,0,.7),
+      0 30px 80px rgba(0,0,0,1);
+    position:relative;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    grid-template-rows:auto 1fr;
+    gap:0;
+    padding:clamp(16px,2vw,30px);
+    transform:rotateX(15deg); /* Isometric slant */
+    transform-style:preserve-3d;
+  }
+  
+  /* Felt Texture Noise */
+  .craps-table::before{
+    content:"";position:absolute;inset:0;
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.5' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.15 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    pointer-events:none;z-index:0;mix-blend-mode:multiply;
+  }
+  
+  /* Gold inner layout border */
+  .craps-table::after{
+    content:"";position:absolute;inset:20px;
+    border:2px solid rgba(217,164,65,.5);
+    border-radius:24px;
+    pointer-events:none;z-index:0;
+  }
+  .craps-table>*{position:relative;z-index:1}
+
+  /* --- Table Zones --- */
+  .table-zone{padding:clamp(4px,1vw,12px)}
+
+  /* Pass / Don't Pass along top */
+  .zone-top{
+    grid-column:1/-1;
+    display:flex;
+    justify-content:center;
+    padding:0 24px clamp(4px,1vw,12px) 24px;
+  }
+
+  /* Left side: Field + Props */
+  .zone-left{
+    display:flex;flex-direction:column;gap:clamp(6px,.8vw,12px);
+    justify-content:center;
+    border-right:2px solid rgba(217,164,65,.4); /* Split the table */
+    padding-right:clamp(10px,1.5vw,20px);
+  }
+
+  /* Right side: Point Rail (vertical) + Dice */
+  .zone-right{
+    display:flex;flex-direction:column;gap:clamp(6px,.8vw,12px);
+    align-items:center;justify-content:flex-start;
+    padding-left:clamp(10px,1.5vw,20px);
+  }
+
+  /* Bottom: Fixed Action Bar (outside the table!) */
+  .zone-bottom{
+    position:fixed;bottom:0;left:0;right:0;
+    background:linear-gradient(0deg, rgba(16,11,25,1) 0%, rgba(29,20,45,.95) 100%);
+    border-top:1px solid rgb(var(--mint-rgb) / .3);
+    box-shadow:0 -10px 40px rgba(0,0,0,.8);
+    display:flex;align-items:center;justify-content:center;
+    gap:clamp(12px,3vw,32px);
+    padding:12px 20px;
+    z-index:300;
+  }
+
+  /* --- Bet Box (universal "painted" style) --- */
+  .bet-box{
+    position:relative;text-align:center;
+    background:transparent;
+    border:1.5px solid rgba(255,255,255,.3); /* Painted white lines */
+    cursor:pointer;transition:all .2s ease;
+    user-select:none;
+    padding:clamp(6px,1vw,14px) clamp(8px,1.5vw,20px);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+  }
+  .bet-box:hover{
+    background:rgba(217,164,65,.15);
+    border-color:var(--violet);
+    box-shadow:inset 0 0 20px rgba(217,164,65,.2);
+  }
+  .bet-box.has-chips{
+    background:rgb(var(--mint-rgb) / .15);
+    border-color:var(--mint);
+    box-shadow:inset 0 0 30px rgb(var(--mint-rgb) / .3);
+  }
+  .bet-box .b-name{
+    font-family:'Anton',sans-serif;
+    font-size:clamp(12px,1.8vw,22px);
+    color:var(--bone);letter-spacing:.06em;
+    text-transform:uppercase;
+    white-space:nowrap;
+  }
+  .bet-box .b-sub{
+    font-family:'Special Elite',serif;
+    font-size:clamp(8px,1vw,12px);
+    color:rgba(255,255,255,.6);margin-top:2px;
+  }
+  
+  /* Specific Bet Layouts */
+  .pass.bet-box{
+    flex:1;
+    border-radius:0;
+    border-bottom:none;
+    border-color:rgba(217,164,65,.6); /* Gold pass line */
+  }
+  .dontpass.bet-box{
+    flex:1;
+    border-radius:0;
+    border-left:none;
+    border-bottom:none;
+  }
+
+  .pass.bet-box .b-name{color:#4cff8d;letter-spacing:.2em;}
+  .dontpass.bet-box .b-name{color:#ff6b6b;letter-spacing:.1em;}
+  .field.bet-box .b-name{color:#ffd700;font-size:clamp(16px,2.5vw,28px);letter-spacing:.4em;}
+  .field.bet-box{border-radius:12px;padding:clamp(10px,2vw,20px);}
+
+  /* --- Point Rail (horizontal inside right zone) --- */
+  .point-rail{
+    display:grid;grid-template-columns:repeat(6,1fr);gap:0;
+    width:100%;
+    border:2px solid rgba(255,255,255,.4);
+    border-radius:8px;
+    overflow:hidden;
+  }
+  .point-rail .bet-box{
+    border:none;
+    border-right:1px solid rgba(255,255,255,.3);
+    border-radius:0;
+  }
+  .point-rail .bet-box:last-child{border-right:none;}
+  
+  .point-rail .bet-box .b-name{
+    font-family:'Cinzel',serif;font-weight:900;
+    color:var(--violet);font-size:clamp(18px,2.5vw,36px);
+  }
+
+  /* --- Hardways row --- */
+  .props-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+    width:100%;
+    border:1.5px solid rgba(255,255,255,.3);
+  }
+  .props-row .bet-box{
+    border:none;border-right:1px solid rgba(255,255,255,.3);
+  }
+  .props-row .bet-box:last-child{border-right:none;}
+
+  /* --- Dealer Puck (realistic) --- */
+  .craps-puck{
+    width:clamp(22px,3vw,40px);height:clamp(22px,3vw,40px);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(7px,1vw,12px);
+    letter-spacing:.05em;
+    box-shadow:0 4px 12px rgba(0,0,0,.9), inset 0 2px 4px rgba(255,255,255,.2);
+    position:absolute;top:-10px;right:-10px;z-index:20;
+    transition:all .5s cubic-bezier(.175,.885,.32,1.275);
+    transform:translateZ(10px); /* Lift in 3D */
+  }
+  .craps-puck.off{
+    background:radial-gradient(circle at 35% 35%,#444,#111);
+    color:#fff;border:3px solid #222;
+  }
+  .craps-puck.on{
+    background:radial-gradient(circle at 35% 35%,#f0e7ff,#9c7bd8);
+    color:#111;border:3px solid #fff;
+    box-shadow:0 0 20px rgba(217,164,65,1), 0 6px 16px rgba(0,0,0,.9);
+  }
+
+  /* --- Chip Badges on felt --- */
+  .bet-badge{
+    position:absolute;top:-12px;right:-8px;
+    background:linear-gradient(180deg,var(--mint),var(--rose));
+    color:#fff;font-family:'Bebas Neue',sans-serif;
+    font-size:clamp(10px,1.2vw,15px);letter-spacing:.1em;
+    padding:2px 8px;border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.8),0 0 12px rgb(var(--mint-rgb) / .6);
+    border:1px solid rgba(255,255,255,.5);z-index:15;
+    transform:translateZ(15px);
+  }
+  .felt-chip-stack{
+    position:absolute;bottom:4px;left:50%;transform:translateX(-50%) translateZ(5px);
+    display:flex;gap:2px;pointer-events:none;z-index:10;
+  }
+  .felt-chip{
+    width:clamp(18px,2.2vw,28px);height:clamp(18px,2.2vw,28px);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(6px,.8vw,10px);
+    border:2px dashed rgba(255,255,255,.6);
+    box-shadow:0 3px 6px rgba(0,0,0,.8), inset 0 -2px 4px rgba(0,0,0,.4);
+  }
+  .felt-chip-10{background:radial-gradient(circle at 35% 35%,#e84040,#991515);color:#fdd}
+  .felt-chip-25{background:radial-gradient(circle at 35% 35%,#2ec44e,#0e6e24);color:#d4ffd4}
+  .felt-chip-50{background:radial-gradient(circle at 35% 35%,#4070e8,#152899);color:#d4dfff}
+  .felt-chip-100{background:radial-gradient(circle at 35% 35%,#333,#0a0a0a);color:var(--violet);border-color:var(--violet)}
+
+  /* --- 3D Dice (center of right zone) --- */
+  .craps-dice-area{
+    width:100%;flex:1;min-height:clamp(80px,12vh,180px);
+    position:relative;
+    transform:translateZ(20px); /* Hover slightly above felt */
+  }
+  .craps-dice-area canvas{width:100%!important;height:100%!important;display:block}
+
+  /* --- Result & History --- */
+  .roll-result{
+    text-align:center;min-height:clamp(30px,4vh,50px);
+    display:flex;align-items:center;justify-content:center;gap:12px;
+    margin-top:8px;
+    transform:translateZ(5px);
+  }
+  .roll-result .result-num{
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(28px,4vw,56px);
+    transition:all .3s;
+  }
+  .roll-result .result-msg{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:clamp(14px,2vw,24px);
+    letter-spacing:.2em;
+  }
+  .result-win .result-num{color:#4cff8d;text-shadow:0 0 30px rgba(76,255,141,.8)}
+  .result-win .result-msg{color:#4cff8d}
+  .result-lose .result-num{color:#ff4c4c;text-shadow:0 0 30px rgba(255,76,76,.8)}
+  .result-lose .result-msg{color:#ff4c4c}
+  .result-point .result-num{color:var(--mint);text-shadow:0 0 30px rgb(var(--mint-rgb) / .8)}
+  .result-point .result-msg{color:var(--violet)}
+  .result-roll .result-num{color:var(--bone)}
+  .result-roll .result-msg{color:var(--bone-dim)}
+
+  /* --- Bottom Chip Rack (Fixed Bar) --- */
+  .chip-rack{
+    display:flex;gap:clamp(8px,1vw,16px);align-items:center;
+  }
+  .chip{
+    width:clamp(44px,6vw,64px);height:clamp(44px,6vw,64px);
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(12px,1.5vw,16px);
+    cursor:pointer;transition:all .25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border:3px dashed rgba(255,255,255,.4);
+    box-shadow:0 4px 12px rgba(0,0,0,.8),inset 0 -2px 4px rgba(0,0,0,.5);
+    user-select:none;-webkit-tap-highlight-color:transparent;
+  }
+  .chip:hover{transform:translateY(-6px) scale(1.1)}
+  .chip.selected{
+    transform:translateY(-8px) scale(1.15);
+    box-shadow:0 0 24px var(--mint),0 8px 20px rgba(0,0,0,.8);
+    border-color:rgba(255,255,255,.8);
+  }
+
+  /* --- Controls (Massive Roll Button) --- */
+  .craps-btn{
+    font-family:'Bebas Neue',sans-serif;
+    font-size:clamp(16px,2vw,28px);letter-spacing:.2em;
+    padding:clamp(10px,1.5vw,16px) clamp(24px,3.5vw,48px);
+    border:none;cursor:pointer;border-radius:8px;
+    transition:all .25s;text-transform:uppercase;
+  }
+  .craps-btn.roll{
+    background:linear-gradient(180deg,var(--mint),var(--rose));
+    color:var(--ink);box-shadow:0 6px 20px rgb(var(--mint-rgb) / .5), inset 0 2px 4px rgba(255,255,255,.3);
+    font-weight:bold;
+  }
+  .craps-btn.roll:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 32px rgb(var(--mint-rgb) / .8), inset 0 2px 4px rgba(255,255,255,.4);
+  }
+  .craps-btn.roll:disabled{
+    opacity:.3;cursor:not-allowed;transform:none;box-shadow:none;
+  }
+  .craps-btn.clear{
+    background:transparent;border:2px solid var(--bone-dim);
+    color:var(--bone-dim);font-size:clamp(12px,1.5vw,16px);
+    padding:clamp(8px,1vw,12px) clamp(16px,2vw,24px);
+  }
+  .craps-btn.clear:hover{border-color:var(--mint);color:var(--mint);background:rgb(var(--mint-rgb) / .1)}
+
+  /* History pips inline */
+  .roll-history{
+    display:flex;gap:4px;align-items:center;justify-content:center;
+    min-height:24px;flex-wrap:nowrap;overflow:hidden;
+    margin-top:6px;transform:translateZ(5px);
+  }
+  .roll-history .pip{
+    width:clamp(20px,2.5vw,28px);height:clamp(20px,2.5vw,28px);
+    border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-family:'Cinzel',serif;font-weight:900;
+    font-size:clamp(9px,1.2vw,13px);
+    border:1px solid var(--line);background:rgba(0,0,0,.5);
+    color:var(--bone-dim);flex-shrink:0;
+  }
+  .roll-history .pip.seven{background:rgb(var(--mint-rgb) / .3);border-color:var(--mint);color:var(--mint);box-shadow:0 0 8px rgb(var(--mint-rgb) / .4)}
+  .roll-history .pip.point{background:rgba(76,255,141,.2);border-color:#4cff8d;color:#4cff8d;box-shadow:0 0 8px rgba(76,255,141,.4)}
+
+  @keyframes confettiFall{
+    0%{transform:translateY(-40px) rotate(0deg) translateZ(50px);opacity:1}
+    100%{transform:translateY(300px) rotate(720deg) translateZ(0);opacity:0}
+  }
+  .confetti{
+    position:absolute;width:8px;height:8px;border-radius:2px;
+    animation:confettiFall 1.5s cubic-bezier(.21,.53,.56,.8) forwards;
+    pointer-events:none;z-index:100;
+  }
+
+  /* --- Mobile Portrait Forced Landscape --- */
+  #rotate-prompt{
+    position:fixed;inset:0;background:rgba(0,0,0,0.95);
+    color:var(--violet);z-index:9999;
+    display:none;flex-direction:column;align-items:center;justify-content:center;
+    font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:.2em;text-align:center;
+    opacity:0;pointer-events:none;
+    animation: promptFade 4s ease-in-out forwards;
+  }
+  @keyframes promptFade{
+    0%{opacity:0} 10%{opacity:1} 80%{opacity:1} 100%{opacity:0}
+  }
+
+  @media (orientation: portrait) and (max-width: 900px){
+    #craps-overlay {
+      top: 50%;
+      left: 50%;
+      right: auto;
+      bottom: auto;
+      width: 100vh;
+      height: 100vw;
+      transform: translate(-50%, -50%) rotate(-90deg);
+    }
+    #rotate-prompt {
+      display: flex;
+    }
+    .craps-table {
+      aspect-ratio: auto;
+      height: 100%;
+      max-height: none;
+      border-radius: 24px;
+      border-width: 8px;
+    }
+    .zone-bottom {
+      padding: 8px 12px;
+      gap: 12px;
+    }
+    .craps-btn {
+      font-size: clamp(14px, 2vh, 20px);
+      padding: 8px 16px;
+    }
+    .chip {
+      width: clamp(36px, 6vh, 50px);
+      height: clamp(36px, 6vh, 50px);
+    }
+  }
+
+  /* Small landscape screen adjustments (e.g. phones already in landscape) */
+  @media (max-width: 900px) and (orientation: landscape){
+    .craps-table {
+      border-radius: 24px;
+      border-width: 8px;
+      aspect-ratio: auto;
+      height: 100%;
+    }
+    .craps-table-wrap {
+      padding: 10px 10px 70px 10px;
+    }
+    .zone-bottom {
+      padding: 8px 12px;
+      gap: 12px;
+    }
+    .craps-btn {
+      font-size: clamp(14px, 2vw, 20px);
+      padding: 8px 16px;
+    }
+    .chip {
+      width: clamp(36px, 6vw, 50px);
+      height: clamp(36px, 6vw, 50px);
+    }
+  }
+</style>
+<link rel="stylesheet" href="./new-year.css" />
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#top" class="brand">T.S. &amp; The Loaded Dice</a>
+  <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+  <ul>
+    <li><a href="#shows">Shows</a></li>
+    <li><a href="#music">Music</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#press">Interviews</a></li>
+    <li><a href="#booking" class="nav-book">Book Us</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-lights" aria-hidden="true"></div>
+  <div class="embers" id="embers" aria-hidden="true"></div>
+  <div id="dice3d" aria-hidden="true"></div>
+  <div class="new-year-fireworks" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="holiday-layout">
+    <div class="holiday-brand">
+      <div class="hero-kicker">Happy New Year</div>
+      <div class="holiday-title">
+        <h1>
+          <span class="top">Tommy Simpson</span>
+          <span class="bot"><span class="amp">&amp;</span> The Loaded Dice</span>
+        </h1>
+        <div class="mobile-dice">
+          <button type="button" class="mobile-dice-button" id="mobile-dice-button" aria-label="Roll the dice" hidden>
+            <span class="mobile-dice-table" id="mobile-dice-table" aria-hidden="true">
+              <span class="mobile-dice-fallback"><span>⚂</span><span>⚃</span></span>
+            </span>
+          </button>
+          <span class="dice-status" id="dice-status" role="status"></span>
+        </div>
+      </div>
+      <div class="tagline">LOADED FROM THE START</div>
+      <div class="subtag">Rock · Country · Soul — live out of East Texas</div>
+      <div class="hero-cta">
+        <a href="#shows" class="btn ghost">Upcoming Shows</a>
+        <a href="#music" class="btn ghost">Hear The Band</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Tommy Simpson &amp; The Loaded Dice</span><span class="dot">●</span>
+    <span>Rock · Country · Soul</span><span class="dot">●</span>
+    <span>Out Of East Texas</span><span class="dot">●</span>
+    <span>Loaded From The Start</span><span class="dot">●</span>
+    <span>Tommy Simpson &amp; The Loaded Dice</span><span class="dot">●</span>
+    <span>Rock · Country · Soul</span><span class="dot">●</span>
+    <span>Out Of East Texas</span><span class="dot">●</span>
+    <span>Loaded From The Start</span><span class="dot">●</span>
+  </div>
+</div>
+
+<section id="shows">
+  <div class="wrap">
+    <div class="eyebrow">Tour</div>
+    <h2>Upcoming Shows</h2>
+
+    <a href="#booking" class="btn shows-booking">Booking now!</a>
+    <div id="show-list"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="music">
+  <div class="wrap">
+    <div class="eyebrow">Listen</div>
+    <h2>The Music</h2>
+    <div class="media-grid">
+      <div class="media-card">
+        <h3>STREAM</h3>
+        <div class="streaming-tabs">
+          <button class="tab active" data-tab="spotify">Spotify</button>
+          <button class="tab" data-tab="apple">Apple Music</button>
+        </div>
+        <div class="tab-panel active" data-panel="spotify">
+          <iframe
+            src="https://open.spotify.com/embed/artist/4OXyiLV0a3gF6jFozJ4sGL?utm_source=generator&theme=0"
+            width="100%" height="380"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"></iframe>
+        </div>
+        <div class="tab-panel" data-panel="apple">
+          <iframe
+            allow="autoplay *; encrypted-media *; clipboard-write"
+            sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
+            src="https://embed.music.apple.com/us/artist/tommy-simpson-and-the-loaded-dice/1374885627"
+            width="100%" height="380" style="border:0;background:transparent"
+            loading="lazy"></iframe>
+        </div>
+        <div class="listen-links">
+          <a href="https://open.spotify.com/artist/4OXyiLV0a3gF6jFozJ4sGL" target="_blank" rel="noopener">Stream on Spotify ↗</a>
+          <a href="https://music.apple.com/us/artist/tommy-simpson-and-the-loaded-dice/1374885627" target="_blank" rel="noopener">Stream / Buy on Apple Music ↗</a>
+          <a href="https://music.apple.com/us/artist/tommy-simpson-and-the-loaded-dice/1374885627?app=itunes" target="_blank" rel="noopener">Buy on iTunes ↗</a>
+        </div>
+        <p style="font-family:'Special Elite',serif;font-size:12px;color:var(--bone-dim);margin-top:10px;text-align:center">
+          Want to own the music? Hit the buy links — supports the band direct.
+        </p>
+      </div>
+      <div class="media-card" id="video">
+        <h3>YOUTUBE</h3>
+        <div class="yt-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/videoseries?list=UUgHy1W9FBo0_KW-uSoAbh_Q&rel=0"
+            title="Tommy Simpson & The Loaded Dice — YouTube"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+        <div class="listen-links">
+          <a href="https://www.youtube.com/@tommysimpsonandtheloadeddice" target="_blank" rel="noopener">Full Channel ↗</a>
+          <a href="https://www.youtube.com/@tommysimpsonandtheloadeddice/videos" target="_blank" rel="noopener">All Videos ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="eyebrow">Live</div>
+    <h2>From The Stage</h2>
+    <div class="gallery" id="gallery-grid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">The Band</div>
+    <h2>About</h2>
+    <p>Tommy Simpson and The Loaded Dice are a four-piece rock, country, and soul outfit playing roadhouses, river parks, and pool halls across East Texas.</p>
+    <div class="pull">"Loaded From The Start."</div>
+    <p>Find us in Lufkin, Nacogdoches, Broaddus — and anywhere there's a cold drink and a stage to load in to. Book us, follow us, come see a show.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="press">
+  <div class="wrap">
+    <h2>Interviews</h2>
+    <details class="interview">
+      <summary>A personal interview with Tommy Simpson</summary>
+      <div class="interview-body">
+        <p>Tommy talks about life on the road, the songs, and the stories behind the band.</p>
+        <iframe class="interview-video"
+          src="https://www.youtube-nocookie.com/embed/dF3cOO4YG44?rel=0"
+          title="A personal interview with Tommy Simpson"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen loading="lazy"></iframe>
+        <a class="interview-watch" href="https://www.youtube.com/watch?v=dF3cOO4YG44" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+        <small class="interview-credit"><a href="https://www.youtube.com/@TheBostonChrisShow" target="_blank" rel="noopener">The Boston Chris Show</a> · Episode 37</small>
+      </div>
+    </details>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="booking">
+  <div class="wrap">
+    <div class="eyebrow">Book Us</div>
+    <h2>Book The Band</h2>
+    <p style="font-family:'Special Elite',serif;color:var(--bone-dim);max-width:640px;margin-bottom:30px;font-size:17px;line-height:1.7">
+      Bars, festivals, private parties, weddings, river bottoms — message the band on Facebook with your event details.
+    </p>
+
+    <a class="btn shows-booking" href="https://www.facebook.com/TommySimpsonandTheLoadedDice/" target="_blank" rel="noopener">Message the band on Facebook</a>
+  </div>
+</section>
+
+<footer>
+  <div class="social">
+    <a href="https://www.facebook.com/TommySimpsonandTheLoadedDice/" target="_blank" rel="noopener" aria-label="Facebook">
+      <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+    </a>
+    <a href="https://www.youtube.com/@tommysimpsonandtheloadeddice" target="_blank" rel="noopener" aria-label="YouTube">
+      <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+    </a>
+    <a href="https://open.spotify.com/artist/4OXyiLV0a3gF6jFozJ4sGL" target="_blank" rel="noopener" aria-label="Spotify">
+      <svg viewBox="0 0 24 24"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zm5.5 17.3a.7.7 0 0 1-1 .2c-2.8-1.7-6.3-2.1-10.4-1.1a.7.7 0 1 1-.4-1.4c4.5-1 8.4-.6 11.6 1.3.4.2.4.6.2 1zm1.5-3.3a.9.9 0 0 1-1.2.3c-3.2-2-8.1-2.5-12-1.4a.9.9 0 1 1-.5-1.7c4.4-1.3 9.8-.7 13.5 1.5.4.3.6.9.2 1.3zm.1-3.4c-3.8-2.3-10.1-2.5-13.8-1.4a1.1 1.1 0 1 1-.6-2.1C8.9 5.8 16 6 20.3 8.6a1.1 1.1 0 1 1-1.2 1.9z"/></svg>
+    </a>
+  </div>
+  <div class="copy">
+    <span class="brand">Tommy Simpson &amp; The Loaded Dice</span>
+    East Texas · Booking: through Facebook DM<br>
+    © <span id="yr"></span> All rights reserved.
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="close" aria-label="Close">×</button>
+  <img id="lightbox-img" alt="" />
+</div>
+
+<script>
+  function spectrumDieMaterial(THREE, number, paletteOffset){
+    const faces = [
+      [242, 191, 106], [164, 201, 249], [203, 177, 239],
+      [249, 239, 212], [224, 165, 200], [122, 160, 229]
+    ];
+    const pips = [
+      [[128,128]], [[76,76],[180,180]], [[68,68],[128,128],[188,188]],
+      [[76,76],[180,76],[76,180],[180,180]], [[72,72],[184,72],[128,128],[72,184],[184,184]],
+      [[76,64],[180,64],[76,128],[180,128],[76,192],[180,192]]
+    ];
+    const face = faces[(number - 1 + paletteOffset) % faces.length];
+    const inverse = face.map(channel => 255 - channel);
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 256;
+    const context = canvas.getContext('2d');
+    const glaze = context.createLinearGradient(0, 0, 256, 256);
+    glaze.addColorStop(0, '#fff8f0');
+    glaze.addColorStop(.38, `rgb(${face.join(' ')})`);
+    glaze.addColorStop(1, `rgb(${face.map(channel => Math.round(channel * .58)).join(' ')})`);
+    context.fillStyle = glaze;
+    context.fillRect(0, 0, 256, 256);
+    context.lineWidth = 11;
+    context.strokeStyle = '#211632b3';
+    context.strokeRect(5, 5, 246, 246);
+    context.lineWidth = 2;
+    context.strokeStyle = '#ffffff8c';
+    context.strokeRect(15, 15, 226, 226);
+    for(const [x,y] of pips[number - 1]){
+      context.beginPath();
+      context.arc(x, y, 22, 0, Math.PI * 2);
+      context.fillStyle = `rgb(${inverse.join(' ')})`;
+      context.fill();
+      context.lineWidth = 5;
+      context.strokeStyle = '#151121';
+      context.stroke();
+    }
+    const texture = new THREE.CanvasTexture(canvas);
+    texture.colorSpace = THREE.SRGBColorSpace;
+    texture.anisotropy = 4;
+    return new THREE.MeshStandardMaterial({
+      map:texture, emissive:0xffffff, emissiveMap:texture, emissiveIntensity:.27,
+      roughness:.38, metalness:.12
+    });
+  }
+
+  // === EMBERS — canvas particle system (sparks twinkle, dodge the cursor) ===
+  (function(){
+    const box = document.getElementById('embers');
+    if(!box) return;
+    if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const cv = document.createElement('canvas');
+    box.appendChild(cv);
+    const ctx = cv.getContext('2d');
+    const DPR = Math.min(window.devicePixelRatio || 1, 2);
+    let W = 0, H = 0;
+    const fit = () => {
+      W = box.clientWidth; H = box.clientHeight;
+      cv.width = W * DPR; cv.height = H * DPR;
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    };
+    fit(); // resize handling lives below, next to frame(), so repaints pair with refits
+
+    // pre-rendered glow sprite — cheap to stamp hundreds of times
+    const S = 64, sp = document.createElement('canvas');
+    sp.width = sp.height = S;
+    const sctx = sp.getContext('2d');
+    const g = sctx.createRadialGradient(S/2, S/2, 0, S/2, S/2, S/2);
+    g.addColorStop(0, '#fffcf1');
+    g.addColorStop(.3, '#ffe2a6eb');
+    g.addColorStop(.66, '#a3c9fa4a');
+    g.addColorStop(1, '#a3c9fa00');
+    sctx.fillStyle = g; sctx.fillRect(0, 0, S, S);
+
+    const N = matchMedia('(max-width:720px)').matches ? 70 : 150;
+    const rnd = (a,b) => a + Math.random() * (b - a);
+    const spawn = (p, init) => {
+      p.x = rnd(0, W); p.y = init ? rnd(0, H) : H + rnd(4, 28);
+      p.vx = rnd(-.25, .25); p.vy = -rnd(.35, 1.35);
+      p.r = rnd(1.2, 3.4); p.a = rnd(.35, .9);
+      p.ph = rnd(0, 7); p.fl = rnd(2, 6);
+    };
+    const P = [];
+    for(let i = 0; i < N; i++){ const p = {}; spawn(p, true); P.push(p); }
+
+    let mx = -1e4, my = -1e4;
+    box.parentElement.addEventListener('pointermove', e => {
+      const r = box.getBoundingClientRect();
+      mx = e.clientX - r.left; my = e.clientY - r.top;
+    }, {passive:true});
+    box.parentElement.addEventListener('pointerleave', () => { mx = my = -1e4; }, {passive:true});
+
+    let run = true;
+    new IntersectionObserver(en => { run = en[0].isIntersecting; }).observe(box);
+
+    let last = performance.now();
+    const frame = now => {
+      const dt = Math.min(33, now - last) / 16.7; last = now;
+      const t = now / 1000;
+      ctx.clearRect(0, 0, W, H);
+      ctx.globalCompositeOperation = 'lighter';
+      for(const p of P){
+        p.x += (p.vx + Math.sin(t * 1.3 + p.ph) * .22) * dt;
+        p.y += p.vy * dt;
+        // sparks scatter away from the cursor
+        const dx = p.x - mx, dy = p.y - my, d2 = dx*dx + dy*dy;
+        if(d2 < 8100){
+          const d = Math.sqrt(d2) || 1, f = (90 - d) / 90 * 1.6;
+          p.x += dx / d * f * dt; p.y += dy / d * f * dt;
+        }
+        if(p.y < -30 || p.x < -30 || p.x > W + 30) spawn(p, false);
+        const tw = p.a * (.55 + .45 * Math.sin(t * p.fl + p.ph));
+        const s = p.r * 6;
+        ctx.globalAlpha = Math.max(0, tw);
+        ctx.drawImage(sp, p.x - s/2, p.y - s/2, s, s);
+      }
+      ctx.globalAlpha = 1;
+    };
+    const tick = now => {
+      requestAnimationFrame(tick);
+      if(!run || document.hidden){ last = now; return; }
+      frame(now);
+    };
+    frame(last); // paint immediately — don't wait for rAF
+    // resizing clears the canvas, so repaint in the same beat
+    addEventListener('resize', () => { fit(); frame(performance.now()); }, {passive:true});
+    requestAnimationFrame(tick);
+  })();
+
+  // === SHOW SCHEDULE ===
+  const shows = [
+    {date:'2026-07-18T16:00', venue:'Slash-O-Meadery',    city:'Nacogdoches, TX'},
+    {date:'2026-08-29T20:00', venue:'Tie & Timber Lodge', city:'Timpson, TX'},
+    {date:'2026-09-26T21:30', venue:"Jim Ann's",          city:'Lufkin, TX'},
+    {date:'2026-10-10T10:00', venue:'Art In The Park',    city:'Family Friendly Community Event'},
+    {date:'2026-12-12T18:00', venue:'Fredonia Brewery', city:"Rockin’ Around the Christmas Keg · Nacogdoches, TX", ends:'9 PM'},
+    {date:'2026-12-19T21:30', venue:'Jim Ann’s Club', city:'Lufkin, TX', ends:'12:30 AM', poster:'images/jim-anns-december-19-2026.webp'}
+  ];
+  const MO = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  const fmtTime = d => {
+    let h = d.getHours(), m = d.getMinutes(), ap = h>=12?'PM':'AM';
+    h = h%12 || 12;
+    return h + (m? ':'+String(m).padStart(2,'0') : '') + ' ' + ap;
+  };
+  const today = new Date(); today.setHours(0,0,0,0);
+  const list = document.getElementById('show-list');
+  const DAY = 86400000;
+  const upcomingDay = s => new Date(s.date).setHours(0,0,0,0) >= Number(today);
+  const orderedShows = [...shows.filter(upcomingDay), ...shows.filter(s => !upcomingDay(s)).reverse()];
+  orderedShows.forEach(s => {
+    const d = new Date(s.date);
+    const showDay = new Date(d); showDay.setHours(0,0,0,0);
+    const diffDays = Math.round((showDay - today) / DAY);
+
+    let badgeHtml = '', extraClass = '';
+    if(diffDays < 0){
+      badgeHtml = '<span class="show-badge past">Past Show</span>';
+      extraClass = ' past';
+    } else if(diffDays === 0){
+      badgeHtml = '<span class="show-badge tonight">★ Tonight</span>';
+      extraClass = ' tonight';
+    } else if(diffDays === 1){
+      badgeHtml = '<span class="show-badge tonight">★ Tomorrow</span>';
+      extraClass = ' tonight';
+    } else if(diffDays <= 7){
+      badgeHtml = `<span class="show-badge soon">This Week · ${diffDays} days</span>`;
+    } else if(diffDays <= 30){
+      badgeHtml = `<span class="show-badge soon">In ${diffDays} days</span>`;
+    }
+
+    const el = document.createElement('div');
+    el.className = 'show' + extraClass;
+    el.innerHTML = `
+      <div class="date">
+        <div class="mo">${MO[d.getMonth()]}</div>
+        <div class="day">${d.getDate()}</div>
+        <div class="yr">${d.getFullYear()}</div>
+      </div>
+      <div class="info">
+        ${badgeHtml}
+        <div class="venue">${s.venue}</div>
+        <div class="city">${s.city}</div>
+        ${s.poster ? `<a class="show-poster" href="${s.poster}">View show flyer</a>` : ''}
+      </div>
+      <div class="time">${fmtTime(d)}${s.ends ? ` – ${s.ends}` : ''}</div>
+    `;
+    if(diffDays < 0) el.style.opacity = '.45';
+    list.appendChild(el);
+  });
+
+  // === GALLERY ===
+  const photos = [
+    {src:'images/newimage.png', alt:'Tommy Simpson & The Loaded Dice — live'},
+    {src:'images/tommy-acoustic-outdoors.webp', alt:'Tommy Simpson singing and playing acoustic guitar outdoors', position:'50% 61%'},
+    {src:'images/tommy-at-the-pool-table.webp', alt:'Tommy leaning over a pool table to line up a shot', position:'40% 50%'},
+    {src:'images/tommy-pool-hall-performance.webp', alt:'Tommy playing guitar above the crowd in a pool hall', position:'50% 32%'},
+    {src:'images/tommy-red-guitar.webp', alt:'Tommy in a patterned shirt and sunglasses holding a guitar', position:'50% 28%'},
+    {src:'images/tommy-outdoor-mic.webp', alt:'Tommy at a microphone under an outdoor canopy', position:'50% 31%'},
+    {src:'images/484152333_1329775762156142_7376995347892747623_n.jpg', alt:'The Loaded Dice — full lineup on stage'},
+    {src:'images/654825800_1661254349008280_5327788115838931027_n.jpg', alt:'The band — black & white portrait'},
+    {src:'images/672030899_1687032769763771_1628672906604735152_n.jpg', alt:'On stage — under the lights'},
+    {src:'images/653426329_1659740992492949_3360200552317595933_n.jpg', alt:'Tommy on stage — arms wide'},
+    {src:'images/676672636_1691513685982346_1668107753769564236_n.jpg', alt:'Tommy at the mic'},
+    {src:'images/650773289_1659739879159727_5314704940896765041_n.jpg', alt:'Bass player — between songs'},
+    {src:'images/650197900_1659737159159999_2586752312627100718_n.jpg', alt:'Guitar — front and center'},
+    {src:'images/615168549_1659735069160208_756457897822834289_n.jpg', alt:'Drummer between sets'},
+    {src:'images/675053110_1688224882977893_2769511120507016190_n.jpg', alt:'Under the Michelob Ultra neon'},
+    {src:'images/674389156_1690586196075095_7882801402599563713_n.jpg', alt:'Pool hall — off the stage'}
+  ];
+  const grid = document.getElementById('gallery-grid');
+  let loadedCount = 0, attemptCount = 0;
+  const checkAllFailed = () => {
+    if(attemptCount === photos.length && loadedCount === 0){
+      // No gallery photos loaded — hide the entire section so it doesn't look broken
+      const sec = document.getElementById('gallery');
+      if(sec) sec.style.display = 'none';
+      // also remove its preceding divider
+      const div = sec.previousElementSibling;
+      if(div && div.classList.contains('divider')) div.style.display = 'none';
+    }
+  };
+  photos.forEach(p => {
+    const t = document.createElement('button');
+    t.type = 'button';
+    t.className = 'tile';
+    const img = new Image();
+    img.alt = p.alt;
+    img.loading = 'lazy';
+    if(p.position) img.style.objectPosition = p.position;
+    img.onload = () => { loadedCount++; attemptCount++; checkAllFailed(); };
+    img.onerror = () => { t.style.display = 'none'; attemptCount++; checkAllFailed(); };
+    img.src = p.src;
+    t.appendChild(img);
+    t.onclick = () => openLightbox(p.src, p.alt);
+    grid.appendChild(t);
+  });
+
+  function openLightbox(src, alt){
+    const lb = document.getElementById('lightbox');
+    const img = document.getElementById('lightbox-img');
+    img.src = src; img.alt = alt;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox(){
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => { if(e.key==='Escape') closeLightbox(); });
+
+  // close mobile menu on link click
+  document.querySelectorAll('nav ul a').forEach(a => a.addEventListener('click', () => {
+    document.getElementById('nav').classList.remove('open');
+  }));
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // === STREAMING TABS ===
+  document.querySelectorAll('.streaming-tabs .tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      btn.parentElement.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === btn));
+      document.querySelectorAll('.tab-panel').forEach(p => {
+        p.classList.toggle('active', p.dataset.panel === target);
+      });
+    });
+  });
+
+  // === BOOKING FORM — AJAX submit to Netlify so user stays on page ===
+  const form = document.getElementById('booking-form');
+  if(form){
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const data = new FormData(form);
+      try{
+        await fetch('/', {
+          method:'POST',
+          headers:{'Content-Type':'application/x-www-form-urlencoded'},
+          body: new URLSearchParams(data).toString()
+        });
+        form.style.display = 'none';
+        const ok = document.getElementById('form-success');
+        ok.classList.add('show');
+        ok.scrollIntoView({behavior:'smooth', block:'center'});
+      }catch(err){
+        alert('Something went wrong sending the form — try DM-ing us on Facebook instead.');
+      }
+    });
+  }
+
+  // === NAV: solid backing once you scroll off the hero ===
+  (function(){
+    const navEl = document.getElementById('nav');
+    const onScroll = () => navEl.classList.toggle('scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, {passive:true});
+    onScroll();
+  })();
+
+  // === SCROLL REVEAL: sections rise into view (progressive enhancement) ===
+  (function(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Blocks that should animate in. Added via JS so no-JS visitors see everything.
+    const targets = document.querySelectorAll(
+      'section .eyebrow, section h2, #shows .show, .media-card, .gallery .tile, #about p, #about .pull, .booking-grid .field, .form-actions'
+    );
+    if(reduce || !('IntersectionObserver' in window)){ return; }
+    targets.forEach((el,i) => {
+      el.classList.add('reveal');
+      if(i % 3 === 1) el.classList.add('d1');
+      else if(i % 3 === 2) el.classList.add('d2');
+    });
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    targets.forEach(el => io.observe(el));
+  })();
+</script>
+
+<!-- === THE LOADED DICE — real 3D dice tumbling in the hero (three.js) === -->
+<script type="module">
+(async () => {
+  const host = document.getElementById('dice3d');
+  const hero = host.parentElement;
+  const table = document.getElementById('mobile-dice-table');
+  const button = document.getElementById('mobile-dice-button');
+  const status = document.getElementById('dice-status');
+  const flatDice = table.querySelector('.mobile-dice-fallback').children;
+  const compact = matchMedia('(max-width: 780px)');
+  const lowMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const announceRoll = () => { status.textContent = 'Rolled a seven.'; };
+  let firstFace = 3;
+  const flatRoll = () => {
+    firstFace = (firstFace + Math.floor(Math.random() * 5)) % 6 + 1;
+    flatDice[0].textContent = String.fromCodePoint(0x267F + firstFace);
+    flatDice[1].textContent = String.fromCodePoint(0x267F + 7 - firstFace);
+    status.textContent = '';
+    requestAnimationFrame(announceRoll);
+  };
+  let roll = flatRoll;
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    if(lowMotion.matches) flatRoll();
+    else roll();
+  });
+
+  try{
+    if(lowMotion.matches) return;
+    const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+
+    const renderer = new THREE.WebGLRenderer({alpha:true, antialias:true, powerPreference:'low-power'});
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    host.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(45, 1, .1, 100);
+    camera.position.z = 9;
+
+    scene.add(new THREE.AmbientLight(0xffffff, .6));
+    const key = new THREE.DirectionalLight(0xffffff, 2.1); key.position.set(3, 5, 6); scene.add(key);
+    const rim = new THREE.DirectionalLight(0xdde3ff, 1.3); rim.position.set(-5, -2, 3); scene.add(rim);
+
+    // Opposite values keep the original seven-complement trick.
+    const mats1 = [5, 2, 6, 1, 4, 3].map(n => spectrumDieMaterial(THREE, n, 0));
+    const mats2 = [2, 5, 1, 6, 3, 4].map(n => spectrumDieMaterial(THREE, n, 2));
+
+    const group = new THREE.Group(); scene.add(group);
+    const mk = (bx, by, s, mats) => {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(1.9, 1.9, 1.9), mats);
+      m.userData = { bx, by, ph:Math.random()*7 };
+      m.scale.setScalar(s);
+      group.add(m); return m;
+    };
+    const dice = [mk(-4, -1.2, 1.15, mats1), mk(4, 1.3, .9, mats2)];
+
+    // synchronized 3D rotation so every visible face pair on the two dice ALWAYS equals 7
+    const rot = { x: Math.random()*7, y: Math.random()*7, z: Math.random()*7 };
+    const rotSpeed = { rx: .005, ry: .006, rz: .003 };
+
+    // === INTERACTIVE BOUNCE & ROLL TO 7 ===
+    // Target face angles pointing a 7-complement pair towards the camera (+Z)
+    const targets = [
+      { rx: 0,            ry: Math.PI / 2,  rz: 0 }, // 5 & 2
+      { rx: 0,            ry: -Math.PI / 2, rz: 0 }, // 2 & 5
+      { rx: -Math.PI / 2, ry: 0,            rz: 0 }, // 6 & 1
+      { rx: Math.PI / 2,  ry: 0,            rz: 0 }, // 1 & 6
+      { rx: 0,            ry: 0,            rz: 0 }, // 4 & 3
+      { rx: 0,            ry: Math.PI,      rz: 0 }  // 3 & 4
+    ];
+
+    let animState = 'idle'; // 'idle' | 'rolling' | 'settling' | 'settled'
+    let rollStartTime = 0;
+    let startRot = { x: 0, y: 0, z: 0 };
+    let endRot = { x: 0, y: 0, z: 0 };
+    const ROLL_TIME = 1000;   // 1.0s fast bounce & tumble
+    const SETTLE_TIME = 500;  // 0.5s smooth snap to 7
+    const PAUSE_TIME = 3000;  // 3.0s locked on 7 before resuming
+
+    // === EASTER EGG: 7 clicks opens the craps game ===
+    let eggClicks = 0;
+    let eggTimer = null;
+
+    const triggerRoll = () => {
+      if (animState === 'rolling') return;
+      status.textContent = '';
+      animState = 'rolling';
+      rollStartTime = performance.now();
+      startRot = { x: rot.x, y: rot.y, z: rot.z };
+      
+      const target = targets[Math.floor(Math.random() * targets.length)];
+      const turnsX = (2 + Math.floor(Math.random() * 2)) * Math.PI * 2;
+      const turnsY = (2 + Math.floor(Math.random() * 2)) * Math.PI * 2;
+      
+      endRot = {
+        x: Math.round((startRot.x + turnsX) / (Math.PI * 2)) * Math.PI * 2 + target.rx,
+        y: Math.round((startRot.y + turnsY) / (Math.PI * 2)) * Math.PI * 2 + target.ry,
+        z: target.rz
+      };
+
+      // Easter egg counter & toast hint
+      eggClicks++;
+      showEggToast(eggClicks);
+      clearTimeout(eggTimer);
+      eggTimer = setTimeout(() => { eggClicks = 0; hideEggToast(); }, 4000);
+      if (eggClicks >= 7) {
+        eggClicks = 0;
+        clearTimeout(eggTimer);
+        hideEggToast();
+        setTimeout(() => { if(window.openCrapsGame) window.openCrapsGame(); }, 400);
+      }
+    };
+
+    function showEggToast(cnt){
+      let toast = document.getElementById('egg-toast');
+      if(!toast){
+        toast = document.createElement('div');
+        toast.id = 'egg-toast';
+        document.body.appendChild(toast);
+      }
+      toast.textContent = `🎲 UNLOCKING CASINO... (${cnt}/7)`;
+      toast.classList.add('show');
+    }
+    function hideEggToast(){
+      const toast = document.getElementById('egg-toast');
+      if(toast) toast.classList.remove('show');
+    }
+
+    hero.addEventListener('pointerdown', e => {
+      if (compact.matches || lowMotion.matches || e.target.closest('a, button, input, select, textarea')) return;
+      triggerRoll();
+    });
+
+    const fit = () => {
+      const r = host.getBoundingClientRect();
+      if(!r.width || !r.height) return;
+      renderer.setSize(r.width, r.height);
+      camera.aspect = r.width / r.height; camera.updateProjectionMatrix();
+      const halfW = Math.tan(camera.fov * Math.PI / 360) * camera.position.z * camera.aspect;
+      const tabletop = compact.matches;
+      const scale = tabletop ? 1.13 : Math.min(1, camera.aspect * .7);
+      dice[0].scale.setScalar(1.15 * scale);
+      dice[1].scale.setScalar(.9 * scale);
+      const side = halfW * (tabletop ? .24 : .74);
+      dice[0].userData.bx = -side;
+      dice[1].userData.bx = side;
+      dice[0].userData.by = tabletop ? 1.45 : -1.2;
+      dice[1].userData.by = tabletop ? -1.45 : 1.3;
+      for(const d of dice) d.position.set(d.userData.bx, d.userData.by, 0);
+      renderer.render(scene, camera); // resize clears the buffer — repaint in the same beat
+    };
+    const placeDice = () => {
+      (compact.matches ? table : hero).appendChild(host);
+      fit();
+    };
+    placeDice();
+    compact.addEventListener('change', placeDice);
+    new ResizeObserver(fit).observe(host);
+    table.dataset.rendered = 'true';
+    roll = triggerRoll;
+
+    renderer.domElement.addEventListener('webglcontextlost', () => {
+      delete table.dataset.rendered;
+      roll = flatRoll;
+    });
+    renderer.domElement.addEventListener('webglcontextrestored', () => {
+      table.dataset.rendered = 'true';
+      roll = triggerRoll;
+    });
+
+    // subtle parallax toward the cursor
+    let tx = 0, ty = 0;
+    addEventListener('pointermove', e => {
+      tx = compact.matches ? 0 : (e.clientX / innerWidth - .5) * .35;
+      ty = compact.matches ? 0 : (e.clientY / innerHeight - .5) * .2;
+    }, {passive:true});
+
+    let run = true;
+    new IntersectionObserver(en => { run = en[0].isIntersecting; }).observe(host);
+
+    renderer.setAnimationLoop(now => {
+      if(!run || document.hidden) return;
+
+      let bounceY = 0;
+
+      if (animState === 'idle') {
+        rot.x += rotSpeed.rx;
+        rot.y += rotSpeed.ry;
+        rot.z += rotSpeed.rz;
+      } else if (animState === 'rolling' || animState === 'settling') {
+        const elapsed = now - rollStartTime;
+
+        if (elapsed < ROLL_TIME) {
+          // Fast tumble & bounce
+          const p = elapsed / ROLL_TIME;
+          const ease = 1 - Math.pow(1 - p, 2);
+          rot.x = startRot.x + (endRot.x - startRot.x) * ease * 0.82;
+          rot.y = startRot.y + (endRot.y - startRot.y) * ease * 0.82;
+          rot.z = startRot.z + (endRot.z - startRot.z) * ease * 0.82;
+          bounceY = Math.abs(Math.sin(elapsed * 0.016)) * 1.5 * (1 - p);
+        } else if (elapsed < ROLL_TIME + SETTLE_TIME) {
+          // Smooth snap to target 7
+          animState = 'settling';
+          const p = (elapsed - ROLL_TIME) / SETTLE_TIME;
+          const easeSettle = p * p * (3 - 2 * p); // smoothstep
+          const midX = startRot.x + (endRot.x - startRot.x) * 0.82;
+          const midY = startRot.y + (endRot.y - startRot.y) * 0.82;
+          const midZ = startRot.z + (endRot.z - startRot.z) * 0.82;
+          rot.x = midX + (endRot.x - midX) * easeSettle;
+          rot.y = midY + (endRot.y - midY) * easeSettle;
+          rot.z = midZ + (endRot.z - midZ) * easeSettle;
+          bounceY = Math.abs(Math.sin(elapsed * 0.02)) * 0.25 * (1 - p);
+        } else {
+          // Settled on 7! Lock for 3 seconds
+          animState = 'settled';
+          announceRoll();
+          rot.x = endRot.x; rot.y = endRot.y; rot.z = endRot.z;
+          bounceY = 0;
+        }
+      } else if (animState === 'settled') {
+        const elapsed = now - (rollStartTime + ROLL_TIME + SETTLE_TIME);
+        rot.x = endRot.x; rot.y = endRot.y; rot.z = endRot.z;
+        bounceY = 0;
+
+        if (elapsed >= PAUSE_TIME) {
+          animState = 'idle'; // 3 seconds passed — resume ambient rotation!
+        }
+      }
+
+      for(const d of dice){
+        const u = d.userData;
+        d.rotation.set(rot.x, rot.y, rot.z);
+        const floatY = (animState === 'settled' || animState === 'settling') ? 0 : Math.sin(now / 1400 + u.ph) * .3;
+        d.position.set(u.bx, u.by + floatY + bounceY * (compact.matches ? .45 : 1), 0);
+      }
+      group.rotation.y += (tx - group.rotation.y) * .04;
+      group.rotation.x += (ty - group.rotation.x) * .04;
+      renderer.render(scene, camera);
+    });
+  }catch(e){
+    delete table.dataset.rendered;
+    roll = flatRoll;
+  }
+})();
+</script>
+
+<!-- === CRAPS EASTER EGG GAME === -->
+<div id="craps-overlay">
+  <button class="craps-close" onclick="closeCrapsGame()">✕ EXIT CASINO</button>
+
+  <div id="rotate-prompt">
+    <div style="font-size:64px;margin-bottom:20px;">↺</div>
+    <div>PLEASE ROTATE</div>
+    <div>YOUR DEVICE</div>
+  </div>
+
+  <!-- HUD Bar -->
+  <div class="craps-hud">
+    <div class="hud-item"><span class="hud-label">RANK</span><span class="hud-val" id="cg-rank">🎲 GREENHORN</span></div>
+    <div class="hud-item"><span class="hud-label">BANKROLL</span><span class="hud-val" id="cg-balance">$1,000</span></div>
+    <div class="hud-item"><span class="hud-label">TOTAL BET</span><span class="hud-val" id="cg-bet">$0</span></div>
+    <div class="hud-item"><span class="hud-label">LAST WIN</span><span class="hud-val" id="cg-last-win">—</span></div>
+    <div class="hud-item"><span class="hud-label">POINT</span><span class="hud-val" id="cg-point">OFF</span></div>
+  </div>
+
+  <!-- The Felt Table -->
+  <div class="craps-table-wrap">
+    <div class="craps-table" id="craps-table">
+
+      <!-- TOP: Pass Line + Don't Pass -->
+      <div class="zone-top">
+        <div class="bet-box pass" data-bet="pass">
+          <div class="b-name">PASS LINE</div>
+          <div class="b-sub">Win 7/11 · Lose 2/3/12</div>
+        </div>
+        <div class="bet-box dontpass" data-bet="dontpass">
+          <div class="b-name">DON'T PASS BAR <span style="font-family:'sans-serif';font-size:0.8em;vertical-align:top;">(12)</span></div>
+          <div class="b-sub">Win 2/3 · Lose 7/11</div>
+        </div>
+      </div>
+
+      <!-- LEFT: Field + Hardways -->
+      <div class="zone-left table-zone">
+        <div class="bet-box field" data-bet="field" style="width:100%">
+          <div class="b-name">F I E L D</div>
+          <div class="b-sub">2<span style="color:#fff">(DOUBLE)</span> · 3 · 4 · 9 · 10 · 11 · 12<span style="color:#fff">(TRIPLE)</span></div>
+        </div>
+        <div class="props-row">
+          <div class="bet-box" data-bet="hard4"><div class="b-name" style="color:var(--violet)">H4</div><div class="b-sub">2+2 · 7:1</div></div>
+          <div class="bet-box" data-bet="hard6"><div class="b-name" style="color:var(--violet)">H6</div><div class="b-sub">3+3 · 9:1</div></div>
+          <div class="bet-box" data-bet="hard8"><div class="b-name" style="color:var(--violet)">H8</div><div class="b-sub">4+4 · 9:1</div></div>
+          <div class="bet-box" data-bet="hard10"><div class="b-name" style="color:var(--violet)">H10</div><div class="b-sub">5+5 · 7:1</div></div>
+        </div>
+        <div class="roll-result" id="cg-result"></div>
+        <div class="roll-history" id="cg-history"></div>
+      </div>
+
+      <!-- RIGHT: Point Rail + 3D Dice -->
+      <div class="zone-right table-zone">
+        <div class="point-rail">
+          <div class="bet-box" data-bet="place-4"><div class="b-name" style="color:var(--violet)">4</div><div class="b-sub">PLACE</div><div class="craps-puck off" id="puck-4" style="display:none">OFF</div></div>
+          <div class="bet-box" data-bet="place-5"><div class="b-name" style="color:var(--violet)">5</div><div class="b-sub">PLACE</div><div class="craps-puck off" id="puck-5" style="display:none">OFF</div></div>
+          <div class="bet-box" data-bet="place-6"><div class="b-name" style="color:var(--violet)">6</div><div class="b-sub">PLACE</div><div class="craps-puck off" id="puck-6" style="display:none">OFF</div></div>
+          <div class="bet-box" data-bet="place-8"><div class="b-name" style="color:var(--violet)">8</div><div class="b-sub">PLACE</div><div class="craps-puck off" id="puck-8" style="display:none">OFF</div></div>
+          <div class="bet-box" data-bet="place-9"><div class="b-name" style="color:var(--violet)">9</div><div class="b-sub">PLACE</div><div class="craps-puck off" id="puck-9" style="display:none">OFF</div></div>
+          <div class="bet-box" data-bet="place-10"><div class="b-name" style="color:var(--violet)">10</div><div class="b-sub">PLACE</div><div class="craps-puck off" id="puck-10" style="display:none">OFF</div></div>
+        </div>
+        <div class="craps-dice-area" id="craps-dice-area"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FIXED BOTTOM: Chips + Roll + Clear -->
+  <div class="zone-bottom">
+    <div class="chip-rack">
+      <div class="chip chip-10" data-val="10">$10</div>
+      <div class="chip chip-25" data-val="25">$25</div>
+      <div class="chip chip-50" data-val="50">$50</div>
+      <div class="chip chip-100" data-val="100">$100</div>
+    </div>
+    <button class="craps-btn roll" id="cg-roll-btn" disabled>🎲 ROLL DICE</button>
+    <button class="craps-btn clear" id="cg-clear-btn">CLEAR BETS</button>
+  </div>
+
+</div>
+
+<script type="module">
+(function(){
+  // ===== CRAPS GAME ENGINE =====
+  const overlay = document.getElementById('craps-overlay');
+  if(!overlay) return;
+
+  let balance = 1000, totalBet = 0, point = null;
+  let bets = {};
+  let phase = 'betting';
+  let chipVal = 25;
+  let history = [];
+  let rollCount = 0; // tracks total rolls to alternate rigged/fair
+  let crapsRenderer = null, crapsScene = null, crapsCamera = null;
+  let crapsDice = [], crapsGroup = null;
+
+  const $balance = document.getElementById('cg-balance');
+  const $bet = document.getElementById('cg-bet');
+  const $lastWin = document.getElementById('cg-last-win');
+  const $result = document.getElementById('cg-result');
+  const $history = document.getElementById('cg-history');
+  const $rollBtn = document.getElementById('cg-roll-btn');
+  const $clearBtn = document.getElementById('cg-clear-btn');
+  const $diceArea = document.getElementById('craps-dice-area');
+  const $rank = document.getElementById('cg-rank');
+  const $point = document.getElementById('cg-point');
+
+  const fmt = n => '$' + n.toLocaleString();
+
+  function getRank(bal){
+    if(bal >= 10000) return '👑 LOADED MASTER';
+    if(bal >= 5000) return '🥇 CASINO LEGEND';
+    if(bal >= 2500) return '🥈 HIGH ROLLER';
+    if(bal >= 1500) return '🔥 HOT HAND';
+    return '🎲 GREENHORN';
+  }
+
+  function updateUI(){
+    totalBet = Object.values(bets).reduce((a,b) => a+b, 0);
+    $balance.textContent = fmt(balance);
+    $bet.textContent = fmt(totalBet);
+    $rank.textContent = getRank(balance);
+    $point.textContent = point ? point : 'OFF';
+    $point.style.color = point ? 'var(--mint)' : 'var(--bone-dim)';
+    $rollBtn.disabled = !(totalBet > 0 && phase === 'betting');
+
+    // Update Puck position
+    document.querySelectorAll('.craps-puck').forEach(p => p.style.display = 'none');
+    if(point){
+      const puck = document.getElementById(`puck-${point}`);
+      if(puck){
+        puck.textContent = 'ON';
+        puck.className = 'craps-puck on';
+        puck.style.display = 'flex';
+      }
+    }
+  }
+
+  // ===== RENDER PHYSICAL STACKED CHIPS ON FELT BOXES =====
+  function renderFeltChips(){
+    document.querySelectorAll('.bet-box').forEach(el => {
+      const betKey = el.dataset.bet;
+      if(!betKey) return;
+      const amt = bets[betKey] || 0;
+
+      el.querySelectorAll('.felt-chip-stack, .bet-badge').forEach(c => c.remove());
+
+      if(amt > 0){
+        el.classList.add('has-chips');
+        const badge = document.createElement('div');
+        badge.className = 'bet-badge';
+        badge.textContent = `$${amt}`;
+        el.appendChild(badge);
+
+        const stack = document.createElement('div');
+        stack.className = 'felt-chip-stack';
+        let temp = amt;
+        const c100 = Math.floor(temp/100); temp%=100;
+        const c50 = Math.floor(temp/50); temp%=50;
+        const c25 = Math.floor(temp/25); temp%=25;
+        const c10 = Math.floor(temp/10);
+        const add = (v,cls) => { const c=document.createElement('div'); c.className=`felt-chip ${cls}`; c.textContent=`$${v}`; stack.appendChild(c); };
+        for(let i=0;i<Math.min(2,c100);i++) add(100,'felt-chip-100');
+        for(let i=0;i<Math.min(2,c50);i++) add(50,'felt-chip-50');
+        for(let i=0;i<Math.min(2,c25);i++) add(25,'felt-chip-25');
+        for(let i=0;i<Math.min(2,c10);i++) add(10,'felt-chip-10');
+        el.appendChild(stack);
+      } else {
+        el.classList.remove('has-chips');
+      }
+    });
+  }
+
+  function speakCallout(text){
+    if('speechSynthesis' in window){
+      try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(text); u.pitch=0.95; u.rate=1.05; u.volume=0.9; speechSynthesis.speak(u); }catch(e){}
+    }
+  }
+
+  // ===== CHIP SELECTION =====
+  document.querySelectorAll('#craps-overlay .chip').forEach(el => {
+    el.addEventListener('click', () => {
+      chipVal = parseInt(el.dataset.val);
+      document.querySelectorAll('#craps-overlay .chip').forEach(c => c.classList.remove('selected'));
+      el.classList.add('selected');
+    });
+  });
+  document.querySelector('#craps-overlay .chip-25')?.classList.add('selected');
+
+  // ===== BET PLACEMENT ON FELT =====
+  document.querySelectorAll('.bet-box').forEach(el => {
+    el.addEventListener('click', () => {
+      if(phase !== 'betting') return;
+      const key = el.dataset.bet;
+      if(!key || chipVal > balance) return;
+      bets[key] = (bets[key] || 0) + chipVal;
+      balance -= chipVal;
+      updateUI();
+      renderFeltChips();
+      playTone(900, .05, 'triangle');
+      setTimeout(() => playTone(1200, .04, 'sine'), 30);
+    });
+  });
+
+  // ===== CLEAR BETS =====
+  $clearBtn.addEventListener('click', () => {
+    if(phase !== 'betting') return;
+    balance += totalBet;
+    bets = {};
+    updateUI();
+    renderFeltChips();
+    $result.innerHTML = '';
+  });
+
+  // ===== WEB AUDIO SOUNDS =====
+  let audioCtx = null;
+  function getAudio(){ if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)(); return audioCtx; }
+  function playTone(freq, dur, type='sine'){
+    try{
+      const ctx=getAudio(), o=ctx.createOscillator(), g=ctx.createGain();
+      o.type=type; o.frequency.value=freq;
+      g.gain.setValueAtTime(.12, ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(.001, ctx.currentTime+dur);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(); o.stop(ctx.currentTime+dur);
+    }catch(e){}
+  }
+  function playWin(){ [523,659,784,1047].forEach((f,i) => setTimeout(() => playTone(f,.15), i*80)); }
+  function playRollSound(){ for(let i=0;i<8;i++) setTimeout(() => playTone(100+Math.random()*300,.03,'square'), i*30); }
+
+  // ===== 3D DICE STAGE =====
+  async function initCrapsDice(){
+    if(crapsRenderer) return;
+    try{
+      const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+
+      crapsRenderer = new THREE.WebGLRenderer({alpha:true, antialias:true});
+      crapsRenderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+      crapsRenderer.setClearColor(0x000000, 0);
+      $diceArea.appendChild(crapsRenderer.domElement);
+
+      crapsScene = new THREE.Scene();
+      crapsCamera = new THREE.PerspectiveCamera(40, 2, .1, 100);
+      crapsCamera.position.set(0, 6, 5);
+      crapsCamera.lookAt(0, 0, 0);
+
+      crapsScene.add(new THREE.AmbientLight(0xffffff, .65));
+      const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3, 8, 4); crapsScene.add(key);
+      const rim = new THREE.DirectionalLight(0xdde3ff, 1.4); rim.position.set(-4, 3, -2); crapsScene.add(rim);
+
+      crapsGroup = new THREE.Group();
+      crapsScene.add(crapsGroup);
+
+      for(let i=0; i<2; i++){
+        const mats = [1,6,2,5,3,4].map(n => spectrumDieMaterial(THREE, n, i * 2));
+        const m = new THREE.Mesh(new THREE.BoxGeometry(.9,.9,.9), mats);
+        m.position.x = i === 0 ? -1 : 1;
+        m.castShadow = true;
+        crapsGroup.add(m);
+        crapsDice.push(m);
+      }
+      fitCrapsDice();
+    }catch(e){console.warn('Craps 3D init failed',e);}
+  }
+
+  function fitCrapsDice(){
+    if(!crapsRenderer) return;
+    const r = $diceArea.getBoundingClientRect();
+    if(r.width < 10 || r.height < 10) return;
+    crapsRenderer.setSize(r.width, r.height);
+    crapsCamera.aspect = r.width / r.height;
+    crapsCamera.updateProjectionMatrix();
+    crapsRenderer.render(crapsScene, crapsCamera);
+  }
+
+  const faceRotations = {
+    1: {x: Math.PI/2,  z: 0},
+    2: {x: 0,          z: 0},
+    3: {x: 0,          z: Math.PI/2},
+    4: {x: 0,          z: -Math.PI/2},
+    5: {x: Math.PI,    z: 0},
+    6: {x: -Math.PI/2, z: 0}
+  };
+
+  function rollCrapsDice(die1Val, die2Val){
+    return new Promise(resolve => {
+      if(!crapsRenderer){ resolve(); return; }
+      playRollSound();
+      const startTime = performance.now();
+      const duration = 1200;
+      const startRots = crapsDice.map(d => ({x:d.rotation.x, y:d.rotation.y, z:d.rotation.z}));
+      const vals = [die1Val, die2Val];
+      const endRots = vals.map(v => {
+        const fr = faceRotations[v];
+        return {
+          x: fr.x + Math.PI*2*(3+Math.floor(Math.random()*3)),
+          y: Math.PI*2*(2+Math.floor(Math.random()*3)),
+          z: fr.z
+        };
+      });
+      const bounceX = [-(0.6+Math.random()*.8), 0.6+Math.random()*.8];
+
+      const animate = (now) => {
+        const elapsed = now - startTime;
+        const p = Math.min(1, elapsed / duration);
+        const ease = 1 - Math.pow(1-p, 3);
+        const bounce = Math.abs(Math.sin(p*Math.PI*3)) * (1-p) * 1.2;
+
+        crapsDice.forEach((d,i) => {
+          d.rotation.x = startRots[i].x + (endRots[i].x - startRots[i].x) * ease;
+          d.rotation.y = startRots[i].y + (endRots[i].y - startRots[i].y) * ease;
+          d.rotation.z = endRots[i].z * ease;
+          d.position.x = bounceX[i] * ease;
+          d.position.y = bounce;
+        });
+        crapsRenderer.render(crapsScene, crapsCamera);
+
+        if(p < 1){
+          requestAnimationFrame(animate);
+        } else {
+          crapsDice.forEach((d,i) => {
+            const fr = faceRotations[vals[i]];
+            d.rotation.set(fr.x, 0, fr.z);
+            d.position.y = 0;
+          });
+          crapsRenderer.render(crapsScene, crapsCamera);
+          resolve();
+        }
+      };
+      requestAnimationFrame(animate);
+    });
+  }
+
+  function spawnConfetti(){
+    const table = document.getElementById('craps-table');
+    const colors = ['#73eccb','#c0a3fa','#ff83b7','#a6aaff','#fbf2e8'];
+    for(let i=0; i<40; i++){
+      const el = document.createElement('div');
+      el.className = 'confetti';
+      el.style.left = Math.random()*100+'%';
+      el.style.top = Math.random()*30+'%';
+      el.style.background = colors[Math.floor(Math.random()*colors.length)];
+      el.style.animationDuration = (1+Math.random())+'s';
+      el.style.animationDelay = Math.random()*.3+'s';
+      el.style.width = (5+Math.random()*6)+'px';
+      el.style.height = (5+Math.random()*6)+'px';
+      el.style.transform = 'rotate('+Math.random()*360+'deg)';
+      table.appendChild(el);
+      setTimeout(() => el.remove(), 2500);
+    }
+  }
+
+  // ===== SMART RIGGING ENGINE =====
+  // Roll 1 (come-out): ALWAYS genuinely random
+  // Even rolls (2nd, 4th, 6th...): RIGGED to maximize payout
+  // Odd rolls (1st, 3rd, 5th...): genuinely random
+  // This makes it feel real but the player steadily wins
+
+  function getRandomDice(){
+    return [Math.floor(Math.random()*6)+1, Math.floor(Math.random()*6)+1];
+  }
+
+  function getRiggedDice(){
+    let d1 = 6, d2 = 6;
+    // Prioritize highest multiplier bets
+    if(bets['hard8']){ d1=4; d2=4; }
+    else if(bets['hard6']){ d1=3; d2=3; }
+    else if(bets['hard4']){ d1=2; d2=2; }
+    else if(bets['hard10']){ d1=5; d2=5; }
+    else if(bets['pass'] && point){ d1=Math.floor(point/2); d2=point-d1; }
+    else if(bets['pass'] && !point){ d1=6; d2=5; } // Yo 11
+    else if(bets['dontpass'] && !point){ d1=1; d2=1; } // Snake eyes 2
+    else if(bets['field']){ d1=6; d2=6; } // Boxcars 12 (3:1)
+    else if(bets[`place-6`]){ d1=4; d2=2; }
+    else if(bets[`place-8`]){ d1=5; d2=3; }
+    else if(bets[`place-4`]){ d1=3; d2=1; }
+    else if(bets[`place-5`]){ d1=3; d2=2; }
+    else if(bets[`place-9`]){ d1=5; d2=4; }
+    else if(bets[`place-10`]){ d1=6; d2=4; }
+    return [d1, d2];
+  }
+
+  // ===== ROLL BUTTON =====
+  $rollBtn.addEventListener('click', async () => {
+    if(phase !== 'betting' || totalBet <= 0) return;
+    phase = 'rolling';
+    $rollBtn.disabled = true;
+    $result.innerHTML = '';
+    $result.className = 'roll-result';
+
+    rollCount++;
+
+    // Smart rigging: first roll random, then alternate
+    let d1, d2;
+    if(rollCount === 1){
+      // First roll is always genuinely random
+      [d1, d2] = getRandomDice();
+    } else if(rollCount % 2 === 0){
+      // Even rolls: RIGGED — help the player
+      [d1, d2] = getRiggedDice();
+    } else {
+      // Odd rolls: genuinely random
+      [d1, d2] = getRandomDice();
+    }
+
+    const total = d1 + d2;
+    await rollCrapsDice(d1, d2);
+
+    history.push(total);
+    if(history.length > 12) history.shift();
+    $history.innerHTML = history.map(v => {
+      let cls = '';
+      if(v === 7) cls = ' seven';
+      else if(v === point) cls = ' point';
+      return `<div class="pip${cls}">${v}</div>`;
+    }).join('');
+
+    // CALCULATE WINNINGS
+    let totalWinPayout = 0;
+    if(bets['field'] && [2,3,4,9,10,11,12].includes(total)){
+      const mult = total===12 ? 3 : (total===2 ? 2 : 1);
+      totalWinPayout += bets['field'] * (mult+1);
+    }
+    if(bets['hard8'] && d1===4 && d2===4) totalWinPayout += bets['hard8'] * 10;
+    if(bets['hard6'] && d1===3 && d2===3) totalWinPayout += bets['hard6'] * 10;
+    if(bets['hard4'] && d1===2 && d2===2) totalWinPayout += bets['hard4'] * 8;
+    if(bets['hard10'] && d1===5 && d2===5) totalWinPayout += bets['hard10'] * 8;
+    if(bets['pass'] && !point && (total===7 || total===11)) totalWinPayout += bets['pass'] * 2;
+    if(bets['pass'] && point && total===point) totalWinPayout += bets['pass'] * 2;
+    if(bets['dontpass'] && !point && (total===2 || total===3)) totalWinPayout += bets['dontpass'] * 2;
+    if(bets[`place-${total}`]) totalWinPayout += Math.floor(bets[`place-${total}`] * 2.2);
+
+    // Handle Point
+    if(!point && [4,5,6,8,9,10].includes(total) && bets['pass']){
+      point = total;
+      speakCallout(`Point is ${total}. Mark the ${total}.`);
+    } else if(point && (total===point || total===7)){
+      point = null;
+    }
+
+    if(totalWinPayout > 0){
+      balance += totalWinPayout;
+      $result.className = 'roll-result result-win';
+      $result.innerHTML = `<span class="result-num">${total}</span><span class="result-msg">WIN +${fmt(totalWinPayout)}!</span>`;
+      $lastWin.textContent = '+'+fmt(totalWinPayout);
+      $lastWin.className = 'hud-val win';
+      playWin(); spawnConfetti();
+      speakCallout(`${total}, Winner! Payout ${totalWinPayout} dollars!`);
+    } else {
+      $result.className = 'roll-result result-roll';
+      $result.innerHTML = `<span class="result-num">${total}</span><span class="result-msg">ROLLED ${total}</span>`;
+      speakCallout(`${total}.`);
+    }
+
+    bets = {};
+    phase = 'betting';
+    updateUI();
+    renderFeltChips();
+  });
+
+  // ===== OPEN / CLOSE =====
+  window.openCrapsGame = async () => {
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    await initCrapsDice();
+    setTimeout(fitCrapsDice, 50);
+    if(crapsRenderer){
+      crapsDice.forEach((d,i) => {
+        d.rotation.set(Math.random()*5, Math.random()*5, Math.random()*5);
+        d.position.x = i===0 ? -1 : 1;
+      });
+      crapsRenderer.render(crapsScene, crapsCamera);
+    }
+    updateUI();
+    renderFeltChips();
+    speakCallout('Welcome to Tommy Simpson Loaded Dice Casino! Place your bets.');
+  };
+
+  window.closeCrapsGame = () => {
+    overlay.classList.remove('open');
+    document.body.style.overflow = '';
+  };
+
+  addEventListener('resize', () => { if(overlay.classList.contains('open')) fitCrapsDice(); }, {passive:true});
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape' && overlay.classList.contains('open')) closeCrapsGame();
+  });
+})();
+</script>
+</body>
+</html>
+

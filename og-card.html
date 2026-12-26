@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Bebas+Neue&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0;width:1200px;height:630px;overflow:hidden;background:#100b19}
+  body{
+    position:relative;
+    font-family:'Cinzel',serif;
+    color:#fbf2e8;
+  }
+  .photo{
+    position:absolute;inset:0;
+    background:url('images/484152333_1329775762156142_7376995347892747623_n.jpg') center/cover no-repeat;
+    filter:grayscale(.4) contrast(1.1) brightness(.45);
+  }
+  .overlay{
+    position:absolute;inset:0;
+    background:
+      linear-gradient(90deg, rgba(16,11,25,.95) 0%, rgba(16,11,25,.65) 50%, rgba(16,11,25,.85) 100%),
+      radial-gradient(ellipse at 30% 50%, rgba(115,236,203,.18), transparent 60%),
+      radial-gradient(ellipse at 80% 80%, rgba(255,131,183,.18), transparent 60%);
+  }
+  .frame{
+    position:absolute;inset:24px;
+    border:2px solid rgba(115,236,203,.35);
+    border-radius:4px;
+  }
+  .content{
+    position:relative;z-index:2;
+    height:100%;
+    display:flex;flex-direction:column;justify-content:center;align-items:center;
+    text-align:center;
+    padding:0 60px;
+  }
+  .eyebrow{
+    font-family:'Bebas Neue',sans-serif;
+    color:#73eccb;
+    letter-spacing:.45em;
+    font-size:22px;
+    margin-bottom:24px;
+    padding:8px 20px;
+    border:1.5px solid #73eccb;
+    background:rgba(115,236,203,.08);
+    border-radius:2px;
+  }
+  h1{
+    font-family:'Cinzel',serif;
+    font-weight:900;
+    font-size:96px;
+    line-height:.95;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    margin:0;
+    background:linear-gradient(180deg, #fbf2e8 0%, #c0a3fa 38%, #73eccb 65%, #ff83b7 100%);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    background-clip:text;
+    text-shadow:0 4px 40px rgba(115,236,203,.5);
+  }
+  h1 .amp{
+    font-family:'Special Elite',serif;
+    font-weight:400;
+    color:#c0a3fa;
+    -webkit-text-fill-color:#c0a3fa;
+    font-size:.6em;
+    margin:0 .15em;
+    vertical-align:.1em;
+  }
+  h1 .bot{display:block;font-size:.72em;margin-top:6px}
+  .tagline{
+    font-family:'Bebas Neue',sans-serif;
+    letter-spacing:.5em;
+    font-size:22px;
+    color:#fbf2e8;
+    margin-top:32px;
+    text-shadow:0 0 18px rgba(0,0,0,.9);
+  }
+  .subtag{
+    font-family:'Special Elite',serif;
+    color:#d2c6dd;
+    font-size:18px;
+    margin-top:18px;
+    letter-spacing:.08em;
+  }
+  /* Decorative dice in corners */
+  .die{
+    position:absolute;
+    width:64px;height:64px;
+    border-radius:10px;
+    background:linear-gradient(180deg,#c0a3fa,#ff83b7);
+    border:2px solid rgba(0,0,0,.4);
+    z-index:1;
+  }
+  .die::before, .die::after, .die i{
+    content:"";position:absolute;
+    width:10px;height:10px;background:#100b19;border-radius:50%;
+  }
+  .die-1{top:60px;left:60px;transform:rotate(-15deg)}
+  .die-1::before{top:12px;left:12px}
+  .die-1::after{bottom:12px;right:12px}
+  .die-1 i{top:50%;left:50%;transform:translate(-50%,-50%)}
+  .die-2{bottom:60px;right:60px;transform:rotate(12deg)}
+  .die-2::before{top:12px;left:12px}
+  .die-2::after{top:12px;right:12px}
+  .die-2 i{bottom:12px;left:12px}
+  .die-2 i.b{bottom:12px;right:12px;left:auto}
+  .die-2 i.c{top:50%;left:50%;transform:translate(-50%,-50%)}
+</style>
+</head>
+<body>
+  <div class="photo"></div>
+  <div class="overlay"></div>
+  <div class="frame"></div>
+  <div class="die die-1"><i></i></div>
+  <div class="die die-2"><i></i><i class="b"></i><i class="c"></i></div>
+  <div class="content">
+    <div class="eyebrow">LIVE OUT OF EAST TEXAS</div>
+    <h1>
+      Tommy Simpson
+      <span class="bot"><span class="amp">&amp;</span> The Loaded Dice</span>
+    </h1>
+    <div class="tagline">LOADED FROM THE START</div>
+    <div class="subtag">Rock · Country · Soul · Tour Dates · Music · Photos</div>
+  </div>
+</body>
+</html>

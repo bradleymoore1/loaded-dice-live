@@ -1,0 +1,14 @@
+Save your photos in this folder.
+
+Filenames the site looks for:
+  hero.jpg              (big background up top — group shot looks best)
+  gallery-01.jpg        (pool hall / Tommy with cue)
+  gallery-02.jpg        (drummer standing)
+  gallery-03.jpg        (guitarist rocking out, pointing)
+  gallery-04.jpg        (Tommy arms wide)
+  gallery-05.jpg        (B&W band group)
+  gallery-06.jpg        (Tommy at mic close-up)
+  gallery-07.jpg        (guitarist under Michelob neon)
+  flyer-livemusic.jpg   (the LIVE MUSIC promo flyer)
+
+Anything missing just gets hidden — won't break the page.
